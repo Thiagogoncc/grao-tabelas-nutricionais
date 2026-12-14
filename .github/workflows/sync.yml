@@ -1,0 +1,65 @@
+# Rodada automatica das tabelas nutricionais: le a loja, acha as tabelas nas fotos e atualiza site/dados.js.
+# So faz commit quando algo mudou de verdade. Se a rodada falha, o workflow fica vermelho e o GitHub avisa por e-mail.
+name: Tabelas nutricionais
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # a cada 10 minutos (o GitHub pode atrasar alguns minutos nos horarios cheios)
+    - cron: "17 12 1 * *"    # dia 1 de cada mes: commit de vida, para o GitHub nao desligar o agendamento
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tabelas-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: sync/package-lock.json
+
+      # Idioma portugues do OCR (cerca de 1 MB), para nao baixar de novo a cada imagem nova.
+      - uses: actions/cache@v4
+        with:
+          path: sync/.tessdata
+          key: tessdata-por-4.0.0_best_int
+
+      - name: Instalar
+        run: npm ci --no-audit --no-fund
+        working-directory: sync
+
+      - name: Rodada
+        shell: bash   # com pipefail: se a rodada falha, o passo falha (o tee nao esconde o erro)
+        run: node sync/sync.mjs | tee rodada.log
+
+      - name: Commit de vida (mensal)
+        if: github.event.schedule == '17 12 1 * *'
+        run: date -u +%Y-%m > .keepalive
+
+      - name: Commit e push so se algo mudou
+        run: |
+          git add site/dados.js sync/estado
+          [ -f .keepalive ] && git add .keepalive
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          msg=$(grep '^RESUMO=' rodada.log | tail -1 | cut -d= -f2-)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "${msg:-Atualiza: estado da rodada}"
+          for t in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 10
+          done
+          exit 1

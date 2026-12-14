@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Tabela nutricional | Grão Nutriworld</title>
+<meta name="description" content="Busque o produto e veja a tabela nutricional.">
+<link rel="preload" href="onest-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<svg hidden aria-hidden="true">
+  <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-mais" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-menos" viewBox="0 0 24 24"><path d="M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-volta" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21M10.5 8v5M8 10.5h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<div class="faixa">Tabela nutricional dos produtos da Grão</div>
+<header class="topo">
+  <a href="https://www.graonutriworld.com.br/" aria-label="Grão Nutriworld, ir para a loja"><img src="logo.webp" alt="Grão Nutriworld" width="122" height="75"></a>
+</header>
+
+<main class="pag" id="pag">
+  <section class="busca" id="busca" aria-labelledby="h1">
+    <h1 id="h1">Qual tabela nutricional você procura?</h1>
+    <form role="search" id="form" autocomplete="off">
+      <label class="sr" for="q">Buscar produto pelo nome</label>
+      <div class="campo">
+        <input id="q" type="search" placeholder="Digite o nome do produto" enterkeyhint="search" autocapitalize="off" spellcheck="false" aria-controls="lista">
+        <button type="button" id="limpar" class="limpar" hidden>Limpar</button>
+        <svg class="ic lupa" aria-hidden="true"><use href="#i-lupa"/></svg>
+      </div>
+    </form>
+    <div class="filtros">
+      <button type="button" class="chip" id="cbtn" aria-haspopup="dialog" aria-expanded="false">Categorias<span class="nb" id="cbn" hidden aria-hidden="true"></span><span class="sr" id="cbs"></span></button>
+      <button type="button" class="tag" id="ctag" hidden><span id="ctag-t"></span><span class="rm">Remover</span></button>
+    </div>
+    <p class="cont" id="cont" role="status"></p>
+    <ul class="lista" id="lista" aria-label="Produtos"></ul>
+    <div class="vazio" id="vazio" hidden>
+      <p id="vazio-t"></p>
+      <button type="button" class="btn" id="vazio-b">Limpar busca</button>
+    </div>
+  </section>
+
+  <div class="dir">
+    <p class="ph" id="ph">Escolha um produto para ver a tabela nutricional.</p>
+    <article class="ficha" id="ficha" hidden aria-labelledby="fnome">
+      <button type="button" class="voltar" id="voltar"><svg class="ic" aria-hidden="true"><use href="#i-volta"/></svg>Voltar à busca</button>
+      <div class="fgrid">
+        <div class="fprod">
+          <img id="fimg" class="fimg" alt="" width="240" height="240" decoding="async">
+          <div class="fnome">
+            <p class="label" id="fcat"></p>
+            <h2 id="fnome" tabindex="-1"></h2>
+          </div>
+        </div>
+        <section class="ftab" id="ftab" aria-labelledby="ftit">
+          <h3 id="ftit">Informação nutricional</h3>
+          <div id="tabs"></div>
+          <div class="breve" id="breve" hidden>
+            <p class="breve-t">Tabela nutricional em breve</p>
+            <p>Ainda estamos preparando esta informação.</p>
+            <a class="btn ouro" id="loja" href="#" rel="noopener">Ver o produto na loja</a>
+          </div>
+        </section>
+        <div class="res" id="res" hidden>
+          <div>Espaço reservado: Ingredientes</div>
+          <div>Espaço reservado: Rastreabilidade</div>
+          <div>Espaço reservado: Sobre o produto</div>
+        </div>
+      </div>
+    </article>
+  </div>
+</main>
+
+<footer class="rodape">
+  <p>Grão Nutriworld ©2026. Grão Nutri World - 50888933000135. Todos os direitos reservados.</p>
+</footer>
+
+<dialog id="cats" aria-labelledby="ctit">
+  <div class="chead">
+    <h2 id="ctit">Categorias</h2>
+    <button type="button" class="btn" id="cfechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Fechar</button>
+  </div>
+  <div class="cbody" id="cbody"></div>
+  <div class="cfoot"><button type="button" class="btn" id="climpar" disabled>Limpar filtro</button></div>
+</dialog>
+
+<dialog id="zoom" aria-label="Tabela nutricional ampliada">
+  <div class="zbar"><button type="button" class="zb" id="zfechar"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Fechar</button></div>
+  <div id="zvp"><img id="zimg" alt="" draggable="false"></div>
+  <div class="zbar zbaixo">
+    <button type="button" class="zb zi" id="zmenos" aria-label="Diminuir o zoom"><svg class="ic" aria-hidden="true"><use href="#i-menos"/></svg></button>
+    <button type="button" class="zb" id="zajusta">Ajustar à tela</button>
+    <button type="button" class="zb zi" id="zmais" aria-label="Aumentar o zoom"><svg class="ic" aria-hidden="true"><use href="#i-mais"/></svg></button>
+  </div>
+</dialog>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

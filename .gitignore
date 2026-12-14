@@ -1,0 +1,10 @@
+node_modules/
+sync/.tessdata/
+sync/saida/
+sync/_probe/
+rodada.log
+*.tmp-*
+.DS_Store
+Thumbs.db
+
+*.stackdump
