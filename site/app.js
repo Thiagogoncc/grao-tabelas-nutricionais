@@ -9,17 +9,36 @@ const h = (t, a, ...k) => { const e = document.createElement(t); for (const x in
 
 /* Imagens do CDN da loja: base + "-<tamanho>.webp". O CDN mantém a proporção, nunca amplia e o maior tamanho é 1024-1024. */
 const larg = (o, s) => s === "1024-1024" ? Math.round(o.w * Math.min(1, 1024 / Math.max(o.w, o.h))) : Math.min(+s.split("-")[0], o.w);
-const url = (o, s) => (o.webp === false && o.url) ? o.url : o.base + "-" + s + ".webp"; // webp false: o CDN recusa gerar o tamanho, usa a URL pronta da loja
-const srcset = (o, ts) => { const v = new Set(); return ts.filter((s) => !v.has(larg(o, s)) && v.add(larg(o, s))).map((s) => url(o, s) + " " + larg(o, s) + "w").join(", "); };
+const VAZIA = "data:image/gif;base64,R0lGODlhAQABAAAAACw="; // produto sem foto: imagem transparente, nada quebra
+const url = (o, s) => !o.base ? VAZIA : (o.webp === false && o.url) ? o.url : o.base + "-" + s + ".webp"; // webp false: o CDN recusa gerar o tamanho, usa a URL pronta da loja
+const srcset = (o, ts) => { if (!o.base) return ""; const v = new Set(); return ts.filter((s) => !v.has(larg(o, s)) && v.add(larg(o, s))).map((s) => url(o, s) + " " + larg(o, s) + "w").join(", "); };
+/* Tamanhos da ficha: os mesmos do pré-carregamento (abaixo) e do cabeca.js, para o navegador reaproveitar o download */
+const T_TAM = ["480-0", "640-0", "1024-1024"], T_SIZES = "(min-width:1000px) 560px, (min-width:720px) 480px, 100vw";
+const F_TAM = ["240-0", "480-0", "640-0"], F_SIZES = "(min-width:1000px) 180px, (min-width:720px) 240px, 112px";
+
+/* Dados: o index.html traz os produtos em JSON de chaves curtas (#dados, gerado por sync/build.mjs) */
+const lerDados = () => {
+  if (window.PRODUTOS) return;
+  const d = JSON.parse($("dados").textContent), B = (b) => (/^https:/.test(b) ? b : d.b + b);
+  window.CATEGORIAS = d.c.map(([id, nome, pai, grupo]) => ({ id, nome, pai, grupo }));
+  window.PRODUTOS = d.p.filter((o) => o && typeof o === "object").map((o) => ({
+    id: String(o.i), slug: o.s, sku: o.q, nome: o.n, categoria: o.c, cats: o.k,
+    urlLoja: o.u || "https://graonutriworld.com.br/produtos/" + o.s + "/",
+    foto: o.f ? { base: B(o.f[0]), w: o.f[1], h: o.f[2], ...(o.f[3] ? { webp: false, url: o.f[3] } : {}) } : null,
+    tabelas: (o.t || []).map(([b, w, h]) => ({ base: B(b), w, h })), status: o.x ? "pendente" : "ok",
+  }));
+};
 const proporcao = (o) => o.w + " / " + o.h;
 
 /* Dados: produtos de window.PRODUTOS e, se existir, a árvore de categorias de window.CATEGORIAS */
 let P = [], CT = [], CM = new Map();
 const caminho = (id) => { const c = CM.get(id); return c.pai && CM.has(c.pai) ? CM.get(c.pai).nome + " › " + c.nome : c.nome; };
 const prepara = () => {
-  P = window.PRODUTOS || [];
+  P = (window.PRODUTOS || []).filter((p) => p && p.id && typeof p.nome === "string" && typeof p.categoria === "string");
   const lista = (window.CATEGORIAS || []).slice(), ids = new Set(lista.map((c) => c.id));
   P.forEach((p) => {
+    if (!p.foto || !p.foto.w) p.foto = { base: "", w: 1, h: 1 };
+    if (!Array.isArray(p.tabelas)) p.tabelas = [];
     p.nome = p.nome.replace(/\s*[\u2014\u2013]\s*/g, ", ").normalize("NFC");
     p.n = Array.from(p.nome, nz).join("");
     p.sem = p.status === "pendente" || !(p.tabelas && p.tabelas.length);
@@ -78,7 +97,7 @@ function destaque(p, m) {
   return o;
 }
 const linha = ({ p, m }) => h("li", {}, h("a", { class: "it", href: u({ ...S, p: p.id }), "data-p": p.id },
-  h("img", { src: url(p.foto, "240-0"), srcset: srcset(p.foto, ["100-0", "240-0"]), sizes: "76px", alt: "", width: 76, height: 76, loading: "lazy", decoding: "async" }),
+  h("img", { loading: "lazy", decoding: "async", sizes: "76px", srcset: srcset(p.foto, ["100-0", "240-0"]), src: url(p.foto, "240-0"), alt: "", width: 76, height: 76 }),
   h("span", { class: "tx" }, h("span", { class: "nm" }, ...destaque(p, m)), h("span", { class: "label" }, p.categoria), ...(p.sem ? [h("span", { class: "sub" }, "Tabela em breve")] : []))));
 function pintarLista() {
   const r = achar(), n = r.length, ve = r.slice(0, lim);
@@ -154,9 +173,12 @@ function pintarFicha() {
   const p = P.find((x) => x.id === S.p), f = $("ficha");
   if (S.p && !p) { S.p = ""; sync(); }
   if (!p) { f.hidden = true; pag.removeAttribute("data-f"); document.title = "Tabela nutricional | Grão Nutriworld"; return; }
-  const fi = $("fimg");
-  fi.src = url(p.foto, "320-0"); fi.srcset = srcset(p.foto, ["240-0", "480-0", "640-0"]);
-  fi.sizes = "(min-width:1000px) 180px, (min-width:720px) 240px, 112px"; fi.alt = p.nome;
+  const fi = $("fimg"), vez = ++fichaVez, ja = feitos.has(p.id) || p.sem;
+  // A tabela vem primeiro (a rede lenta divide a banda entre as imagens): a foto só começa quando a tabela chegou.
+  // Pré-carregada (toque, foco, ócio): as duas já estão no cache e entram juntas.
+  const poeFoto = () => { if (vez !== fichaVez || fi.dataset.v === String(vez)) return; fi.dataset.v = vez; fi.sizes = F_SIZES; fi.srcset = srcset(p.foto, F_TAM); fi.src = url(p.foto, "320-0"); };
+  fi.removeAttribute("srcset"); fi.src = VAZIA; fi.alt = p.nome;
+  if (ja) poeFoto(); else setTimeout(poeFoto, 2500);
   fi.style.aspectRatio = proporcao(p.foto);
   $("fcat").textContent = p.categoria; $("fnome").textContent = p.nome;
   const tabs = $("tabs"), n = p.tabelas.length;
@@ -164,12 +186,24 @@ function pintarFicha() {
   if (p.sem) { tabs.replaceChildren(); $("loja").href = p.urlLoja; }
   else tabs.replaceChildren(...p.tabelas.map((t, i) => {
     const nome = n > 1 ? "Tabela " + (i + 1) + " de " + n : "";
-    const im = h("img", { src: url(t, "640-0"), srcset: srcset(t, ["480-0", "640-0", "1024-1024"]), sizes: "(min-width:1000px) 560px, (min-width:720px) 480px, 100vw", alt: "Tabela nutricional de " + p.nome + (nome ? ", " + nome.toLowerCase() : ""), width: t.w, height: t.h, decoding: "async" });
+    // primeiro a versão de 640 (rápida), depois a de 1024 (nítida no celular); o navegador troca sem pulo
+    const im = h("img", { sizes: T_SIZES, srcset: srcset(t, ja ? T_TAM : T_TAM.slice(0, 2)), src: url(t, "640-0"), alt: "Tabela nutricional de " + p.nome + (nome ? ", " + nome.toLowerCase() : ""), width: t.w, height: t.h, decoding: "async", fetchpriority: "high" });
     im.style.aspectRatio = proporcao(t);
     const bt = h("button", { type: "button", class: "timg", "aria-label": "Ampliar a tabela nutricional" + (nome ? ", " + nome.toLowerCase() : "") }, im);
     const am = h("button", { type: "button", class: "btn" });
     am.innerHTML = '<svg class="ic" aria-hidden="true"><use href="#i-zoom"/></svg>Ampliar tabela' + (n > 1 ? " " + (i + 1) : "");
     bt.onclick = am.onclick = () => ampliar(i);
+    // a tabela não carregou (sem internet, imagem fora do ar): o nome do produto e "Tentar de novo"
+    let tentativa = 0;
+    im.onload = () => { im.onload = null; poeFoto(); if (!ja) im.srcset = srcset(t, T_TAM); };
+    im.onerror = () => {
+      poeFoto();
+      if (im.naturalWidth) return; // a versão nítida falhou, a de 640 continua na tela
+      const b = h("button", { type: "button", class: "btn" }, "Tentar de novo");
+      const caixa = h("div", { class: "breve", role: "status" }, h("p", { class: "breve-t" }, p.nome), h("p", {}, "Não foi possível carregar a tabela nutricional."), b);
+      b.onclick = () => { caixa.replaceWith(bt); am.style.display = ""; im.srcset = ""; im.src = url(t, "640-0") + "?t=" + ++tentativa; };
+      if (bt.isConnected) { bt.replaceWith(caixa); am.style.display = "none"; }
+    };
     return h("figure", { class: "tb" }, ...(nome ? [h("p", { class: "tcap" }, nome)] : []), bt, am);
   }));
   $("res").hidden = !RES;
@@ -189,7 +223,7 @@ function voltar() {
   else { S.p = ""; history.replaceState({ app: 1 }, "", u(S)); aplicar(); }
 }
 function aplicar(y) {
-  inp.value = S.q; pintarFiltro(); pintarLista(); pintarFicha();
+  inp.value = S.q; pintarFiltro(); pintarFicha(); pintarLista(); // a ficha primeiro: no celular a lista fica escondida e não baixa miniaturas
   if (!S.p) {
     const a = ultimo && ul.querySelector('a[data-p="' + ultimo + '"]');
     if (a && mobile.matches) a.focus({ preventScroll: true });
@@ -199,7 +233,7 @@ function aplicar(y) {
 addEventListener("popstate", () => { ler(); lim = LIMITE; aplicar(history.state && history.state.y); });
 
 /* Eventos da busca */
-inp.oninput = () => { S.q = inp.value; lim = LIMITE; sync(); pintarLista(); };
+inp.oninput = () => { S.q = inp.value; lim = LIMITE; sync(); pintarLista(); clearTimeout(parado); parado = setTimeout(primeiros, 120); };
 $("form").onsubmit = (e) => e.preventDefault();
 const limpar = (tudo) => { S.q = ""; if (tudo) S.c = ""; lim = LIMITE; inp.value = ""; sync(); pintarFiltro(); pintarLista(); inp.focus(); };
 $("limpar").onclick = () => limpar();
@@ -266,9 +300,38 @@ vp.onpointermove = (e) => {
 vp.onpointerup = vp.onpointercancel = (e) => { pt.delete(e.pointerId); d0 = 0; };
 addEventListener("resize", () => dz.open && ajustar());
 
-/* Início */
-prepara(); montarPainel();
+/* Carregar enquanto o cliente mexe: a tabela (e a foto da ficha) dos primeiros resultados no ócio e depois de
+   120 ms parado de digitar, e a do produto sob o dedo, o mouse ou o foco. Economia de dados ou rede 2G: só a tocada. */
+const feitos = new Set(), guarda = [];
+let fichaVez = 0;
+let parado = 0;
+const economia = () => { const c = navigator.connection; return !!(c && (c.saveData || /2g/.test(c.effectiveType || ""))); };
+function pre(p) {
+  if (!p || feitos.has(p.id) || feitos.size > 120) return;
+  feitos.add(p.id);
+  const im = (o, tam, sizes) => { const i = new Image(); i.decoding = "async"; i.sizes = sizes; i.srcset = srcset(o, tam); i.src = url(o, tam[1]); guarda.push(i); };
+  if (!p.sem) im(p.tabelas[0], T_TAM, T_SIZES);
+  if (p.foto.base) im(p.foto, F_TAM, F_SIZES);
+}
+function primeiros() { if (!economia() && !S.p) achar().slice(0, 3).forEach((x) => pre(x.p)); }
+const sob = (e) => { const a = e.target.closest && e.target.closest("a.it"); if (a) pre(P.find((x) => x.id === a.dataset.p)); };
+ul.addEventListener("pointerdown", sob, { passive: true });
+ul.addEventListener("focusin", sob);
+ul.addEventListener("pointerover", (e) => { if (e.pointerType === "mouse" && !economia()) sob(e); }, { passive: true });
+
+/* Início: dados que não chegaram ou vieram estragados = aviso com "Recarregar" (nunca uma página quebrada) */
+try { lerDados(); prepara(); } catch (e) { P = []; }
+if (!P.length) {
+  document.documentElement.removeAttribute("data-qr");
+  ul.replaceChildren(); $("cont").textContent = "";
+  $("vazio-t").textContent = "Não foi possível carregar os produtos. Confira a internet e recarregue a página.";
+  $("vazio-b").textContent = "Recarregar"; $("vazio-b").onclick = () => location.reload(); $("vazio").hidden = false;
+  $("cbtn").style.display = "none";
+  return;
+}
+montarPainel();
 history.scrollRestoration = "manual";
 ler(); if (S.p) ultimo = S.p;
-aplicar();
+try { aplicar(); } finally { document.documentElement.removeAttribute("data-qr"); }
+(window.requestIdleCallback || setTimeout)(primeiros, { timeout: 3000 });
 })();

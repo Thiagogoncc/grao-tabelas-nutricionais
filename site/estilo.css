@@ -32,6 +32,8 @@ button,input{font:inherit;color:inherit}
 button{cursor:pointer}
 img{display:block}
 svg[hidden]{display:none}
+html[data-qr] #lista{display:none} /* link do QR: a lista do HTML espera o app.js, a tabela baixa primeiro */
+html[data-qr] .pag,html[data-qr] .rodape{visibility:hidden} /* e a página aparece já com a ficha, sem pulo */
 a{color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ic{width:22px;height:22px;flex:none}

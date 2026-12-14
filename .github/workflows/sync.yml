@@ -48,7 +48,7 @@ jobs:
 
       - name: Commit e push so se algo mudou
         run: |
-          git add site/dados.js sync/estado
+          git add site/dados.js site/index.html site/_headers sync/estado
           [ -f .keepalive ] && git add .keepalive
           if git diff --cached --quiet; then
             echo "Nada mudou."

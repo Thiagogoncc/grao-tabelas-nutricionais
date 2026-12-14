@@ -11,6 +11,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { lerCatalogo, baseDe, grupoDe } from "./catalogo.mjs";
 import { classificarBuffer, configurarOcr, fecharOcr, VERSAO } from "./classificar.mjs";
+import { build } from "./build.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 export const MINIMO = 0.8; // fracao minima da rodada anterior
@@ -229,7 +230,8 @@ export async function rodada({
     gravarJson(f("ausentes.json"), ausentes);
     gravarJson(f("contagem.json"), { produtosNaLoja: cat.lidosUcp, incluidos: cat.permitidos.length, categorias: cat.arvore?.cats?.size ?? 0 });
   }
-  const mudou = gravar(siteArq, `window.CATEGORIAS = ${JSON.stringify(categorias, null, 1)};\nwindow.PRODUTOS = ${JSON.stringify(produtos, null, 1)};\n`);
+  const mudouDados = gravar(siteArq, `window.CATEGORIAS = ${JSON.stringify(categorias, null, 1)};\nwindow.PRODUTOS = ${JSON.stringify(produtos, null, 1)};\n`);
+  const mudou = build(path.dirname(siteArq)) || mudouDados; // index.html publicado (pagina pronta, ver build.mjs)
 
   return {
     segundos: +((Date.now() - t0) / 1000).toFixed(1),

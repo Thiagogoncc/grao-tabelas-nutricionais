@@ -7,7 +7,7 @@ Página onde o cliente pesquisa um produto da loja e vê a foto do produto e a t
 1. A cada 10 minutos, o GitHub roda sozinho o programa da pasta `sync`.
 2. Ele lê a loja (graonutriworld.com.br): todos os produtos, as fotos de cada um e as categorias do menu.
 3. Ele olha cada foto nova e descobre sozinho qual é a tabela nutricional (lendo o texto da imagem). O nome do arquivo não importa.
-4. Ele grava o resultado em `site/dados.js`. A página publicada mostra esse arquivo.
+4. Ele grava o resultado em `site/dados.js` e monta a página publicada, `site/index.html`, já com os produtos dentro dela. Assim a lista aparece na hora, sem esperar outro arquivo.
 5. Só quando algo mudou de verdade (produto novo, foto nova, tabela encontrada, categoria nova) ele salva uma versão nova. Se nada mudou, nada é salvo.
 
 Observação: o GitHub pode atrasar a rodada alguns minutos nos horários de muito movimento. Então uma mudança na loja aparece na página em cerca de 10 a 20 minutos, às vezes um pouco mais.
@@ -75,3 +75,9 @@ O GitHub manda um e-mail quando uma rodada falha, e o item aparece em vermelho e
 - `.github/workflows/sync.yml`: o agendamento de 10 minutos.
 
 Para rodar no computador: `cd sync`, `npm ci`, depois na pasta principal `node sync/sync.mjs`. Testes: `cd sync` e `node --test`.
+
+## A página publicada
+
+- Não edite `site/index.html` nem `site/_headers`: os dois são gerados. Para mudar a página, edite `site/index.template.html`, `site/estilo.css`, `site/app.js` ou `site/cabeca.js` e rode `node sync/build.mjs` (a rodada de 10 minutos também roda).
+- `site/_headers.template` vira `site/_headers` com as regras de segurança da Cloudflare Pages. A proteção só aceita o código que está dentro da página; por isso o `_headers` precisa ser gerado de novo sempre que o código muda (o `build.mjs` faz isso).
+- `onest-latin.woff2` e `logo.webp` ficam guardados no navegador por 1 ano. Para trocar o logo, use um nome de arquivo diferente.
