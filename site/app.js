@@ -168,11 +168,41 @@ $("cfechar").onclick = fecharPainel;
 $("climpar").onclick = () => { aplicarFiltro(""); fecharPainel(); };
 $("ctag").onclick = () => { aplicarFiltro(""); cbtn.focus(); };
 
+/* Cartão da tabela no celular: tocar no produto abre a ficha num cartão que sobe de baixo (metade da tela), com o fundo escurecido.
+   Só vale quando o produto foi aberto pela lista (history.state.folha); o link do QR (?p=) abre a ficha inteira, como antes. */
+const raiz = document.documentElement, dir = document.querySelector(".dir"), veu = $("veu");
+const sheetEm = () => mobile.matches && !!(history.state && history.state.folha);
+const folhaAberta = () => raiz.hasAttribute("data-s");
+const travar = (on) => document.querySelectorAll(".faixa,.topo,#busca,.rodape").forEach((e) => { e.inert = on; });
+let saidaT = 0;
+function abrirFolha() {
+  clearTimeout(saidaT); raiz.removeAttribute("data-sx"); dir.style.removeProperty("--dy"); dir.style.transform = "";
+  if (!folhaAberta()) { raiz.setAttribute("data-s", ""); veu.hidden = false; }
+  travar(true); dir.setAttribute("role", "dialog"); dir.setAttribute("aria-modal", "true"); dir.setAttribute("aria-labelledby", "fnome");
+}
+function fecharFolha(depois) {
+  clearTimeout(saidaT);
+  dir.removeAttribute("role"); dir.removeAttribute("aria-modal"); dir.removeAttribute("aria-labelledby");
+  // o fundo só volta a aceitar toque quando o cartão acabou de descer (um toque a mais no fundo escuro não abre o logo nem um produto)
+  const fim = () => {
+    raiz.removeAttribute("data-s"); raiz.removeAttribute("data-sx"); veu.hidden = true; dir.style.removeProperty("--dy"); dir.style.transform = ""; travar(false);
+    if (depois) depois();
+    const a = !S.p && ultimo && ul.querySelector('a[data-p="' + ultimo + '"]'); if (a && mobile.matches) a.focus({ preventScroll: true });
+  };
+  if (!folhaAberta() || matchMedia("(prefers-reduced-motion:reduce)").matches) return fim();
+  raiz.setAttribute("data-sx", ""); saidaT = setTimeout(fim, 230);
+}
+
 /* Ficha */
 function pintarFicha() {
   const p = P.find((x) => x.id === S.p), f = $("ficha");
   if (S.p && !p) { S.p = ""; sync(); }
-  if (!p) { f.hidden = true; pag.removeAttribute("data-f"); document.title = "Tabela nutricional | Grão Nutriworld"; return; }
+  if (!p) {
+    pag.removeAttribute("data-f"); document.title = "Tabela nutricional | Grão Nutriworld";
+    if (folhaAberta()) fecharFolha(() => { f.hidden = true; }); // a ficha continua à vista enquanto o cartão desce
+    else f.hidden = true;
+    return;
+  }
   const fi = $("fimg"), vez = ++fichaVez, ja = feitos.has(p.id) || p.sem;
   // A tabela vem primeiro (a rede lenta divide a banda entre as imagens): a foto só começa quando a tabela chegou.
   // Pré-carregada (toque, foco, ócio): as duas já estão no cache e entram juntas.
@@ -208,17 +238,23 @@ function pintarFicha() {
   }));
   $("res").hidden = !RES;
   document.title = p.nome + " | Tabela nutricional | Grão Nutriworld";
-  f.hidden = false; pag.setAttribute("data-f", "");
+  f.hidden = false;
+  if (sheetEm()) { pag.removeAttribute("data-f"); abrirFolha(); }
+  else { if (folhaAberta()) fecharFolha(); pag.setAttribute("data-f", ""); }
   f.style.animation = "none"; void f.offsetWidth; f.style.animation = "";
 }
 function abrir(id) {
   ultimo = id;
-  if (!S.p) { history.replaceState({ app: 1, y: scrollY }, "", u(S)); S.p = id; history.pushState({ app: 1 }, "", u(S)); }
+  if (!S.p) { history.replaceState({ app: 1, y: scrollY }, "", u(S)); S.p = id; history.pushState({ app: 1, folha: mobile.matches ? 1 : 0 }, "", u(S)); }
   else { S.p = id; history.replaceState(history.state, "", u(S)); }
   pintarFicha(); marcar();
-  if (mobile.matches) { scrollTo(0, 0); $("fnome").focus({ preventScroll: true }); }
+  if (sheetEm()) $("sfechar").focus({ preventScroll: true });
+  else if (mobile.matches) { scrollTo(0, 0); $("fnome").focus({ preventScroll: true }); }
 }
+let voltando = 0;
 function voltar() {
+  if (voltando) return; // dois toques seguidos não voltam duas entradas (sairia da página)
+  voltando = setTimeout(() => { voltando = 0; }, 450);
   if (history.state && history.state.app) history.back();
   else { S.p = ""; history.replaceState({ app: 1 }, "", u(S)); aplicar(); }
 }
@@ -239,6 +275,23 @@ const limpar = (tudo) => { S.q = ""; if (tudo) S.c = ""; lim = LIMITE; inp.value
 $("limpar").onclick = () => limpar();
 $("vazio-b").onclick = () => limpar(true);
 $("voltar").onclick = voltar;
+/* Cartão da tabela: fechar pelo X, pelo fundo escuro, pela tecla Esc ou arrastando para baixo; girar o aparelho ajusta o modo */
+const fechaCartao = () => { if (folhaAberta() && !raiz.hasAttribute("data-sx")) voltar(); }; // durante a descida o toque não faz nada (não sai da página)
+$("sfechar").onclick = fechaCartao;
+veu.onclick = fechaCartao;
+addEventListener("keydown", (e) => { if (e.key === "Escape" && !dz.open) fechaCartao(); });
+mobile.addEventListener("change", () => { if (S.p) pintarFicha(); else if (folhaAberta()) fecharFolha(); });
+{
+  const alca = $("alca"); let y0 = null, dy = 0;
+  alca.addEventListener("pointerdown", (e) => { if (e.button) return; y0 = e.clientY; dy = 0; alca.setPointerCapture(e.pointerId); dir.style.transition = "none"; });
+  alca.addEventListener("pointermove", (e) => { if (y0 == null) return; dy = Math.max(0, e.clientY - y0); dir.style.transform = "translateY(" + dy + "px)"; });
+  const solta = () => {
+    if (y0 == null) return; y0 = null; dir.style.transition = "";
+    if (dy > 90 && !raiz.hasAttribute("data-sx")) { dir.style.setProperty("--dy", dy + "px"); dir.style.transform = ""; voltar(); }
+    else { dir.style.transform = ""; }
+  };
+  alca.addEventListener("pointerup", solta); alca.addEventListener("pointercancel", solta);
+}
 const links = () => [...ul.querySelectorAll("a.it, button.mais")];
 inp.onkeydown = (e) => {
   if (e.key === "ArrowDown") { e.preventDefault(); (links()[0] || inp).focus(); }
