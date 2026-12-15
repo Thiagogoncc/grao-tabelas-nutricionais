@@ -213,3 +213,19 @@ test("a regra do OCR: tabela so com cabecalho e os 4 essenciais; texto de embala
   const meio = lerTermos("Rico em proteínas, fibras e baixo teor de sódio. Carboidratos de qualidade");
   assert.equal(decidir(meio, px).tipo, "incerta");
 });
+
+test("lerUcp: resposta 200 com texto de erro (nao JSON) e repetida, nao derruba a rodada", async () => {
+  const { lerUcp } = await import("./catalogo.mjs");
+  ESPERAS.splice(0, ESPERAS.length, 0, 0, 0);
+  const perfil = { ucp: { services: { "dev.ucp.shopping": [{ transport: "mcp", endpoint: "https://x.example/mcp" }] } } };
+  const ok = { result: { content: [{ type: "text", text: JSON.stringify({ products: [{ id: 1, handle: "a", title: "A", url: "u", media: [] }], pagination: { total_count: 1 } }) }] } };
+  let mcp = 0;
+  const fetcher = async (u) => {
+    if (u.endsWith("/.well-known/ucp")) return { ok: true, status: 200, text: async () => JSON.stringify(perfil) };
+    mcp++;
+    return { ok: true, status: 200, text: async () => (mcp === 1 ? "Error while processing" : JSON.stringify(ok)) };
+  };
+  const r = await lerUcp(fetcher);
+  assert.equal(r.produtos.length, 1);
+  assert.equal(mcp, 2);
+});

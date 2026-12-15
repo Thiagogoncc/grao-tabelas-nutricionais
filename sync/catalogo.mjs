@@ -51,15 +51,23 @@ async function endpointMcp(fetcher) {
 
 async function paginaMcp(ep, cursor, id, fetcher) {
   const catalog = { pagination: { limit: 50, ...(cursor ? { cursor } : {}) } };
-  const r = await getLoja(ep, {
-    method: "POST",
-    headers: { "content-type": "application/json", accept: "application/json" },
-    body: JSON.stringify({ jsonrpc: "2.0", id, method: "tools/call", params: { name: "search_catalog", arguments: { catalog } } }),
-  }, fetcher);
-  const j = JSON.parse(await r.text());
-  if (j.error) throw new Error("MCP: " + JSON.stringify(j.error).slice(0, 200));
-  const txt = j.result?.content?.find((c) => c.type === "text")?.text;
-  return JSON.parse(txt);
+  // A loja as vezes responde 200 com uma mensagem de erro em texto (nao JSON): repete a pagina em vez de derrubar a rodada.
+  for (let t = 0; ; t++) {
+    try {
+      const r = await getLoja(ep, {
+        method: "POST",
+        headers: { "content-type": "application/json", accept: "application/json" },
+        body: JSON.stringify({ jsonrpc: "2.0", id, method: "tools/call", params: { name: "search_catalog", arguments: { catalog } } }),
+      }, fetcher);
+      const j = JSON.parse(await r.text());
+      if (j.error) throw new Error("MCP: " + JSON.stringify(j.error).slice(0, 200));
+      const txt = j.result?.content?.find((c) => c.type === "text")?.text;
+      return JSON.parse(txt);
+    } catch (e) {
+      if (t >= ESPERAS.length) throw e;
+      await dorme(ESPERAS[t]);
+    }
+  }
 }
 
 // Todos os produtos do UCP, com a galeria na ordem.
