@@ -236,6 +236,13 @@ window.CATEGORIAS = [
   "pai": null,
   "grupo": "destaque",
   "total": 10
+ },
+ {
+  "id": "natal-da-grao",
+  "nome": "Natal da Grão",
+  "pai": null,
+  "grupo": "destaque",
+  "total": 49
  }
 ];
 window.PRODUTOS = [
@@ -1075,7 +1082,8 @@ window.PRODUTOS = [
    "granel/frutas-secas-e-desidratadas",
    "selecao-grao-nutri",
    "cliente-vip",
-   "chips-selecionados"
+   "chips-selecionados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/banana-chips-crocante-snack-doce-e-natural-a0r0u/",
   "foto": {
@@ -1689,7 +1697,8 @@ window.PRODUTOS = [
    "granel",
    "granel/frutas-secas-e-desidratadas",
    "selecao-grao-nutri",
-   "cliente-vip"
+   "cliente-vip",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/blueberry-desidratado-mirtilo/",
   "foto": {
@@ -1892,7 +1901,8 @@ window.PRODUTOS = [
    "granel/queridinhos-da-grao",
    "granel/oleaginosas",
    "cliente-vip",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-caramelizada-com-coco/",
   "foto": {
@@ -1997,7 +2007,8 @@ window.PRODUTOS = [
    "granel/oleaginosas",
    "selecao-grao-nutri",
    "cliente-vip",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-slw-torrada-salgada/",
   "foto": {
@@ -2027,7 +2038,8 @@ window.PRODUTOS = [
    "granel/oleaginosas",
    "selecao-grao-nutri",
    "cliente-vip",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-slw-torrada-sem-sal/",
   "foto": {
@@ -2195,7 +2207,8 @@ window.PRODUTOS = [
    "granel/mais-vendidos",
    "granel/oleaginosas",
    "cliente-vip",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-do-para-media/",
   "foto": {
@@ -2715,7 +2728,8 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "chips-selecionados"
+   "chips-selecionados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-banana-com-paprica-14hv5/",
   "foto": {
@@ -3966,7 +3980,8 @@ window.PRODUTOS = [
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/damasco-turco-com-cobertura-de-chocolate-1veg8/",
   "foto": {
@@ -3994,7 +4009,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "snacks-premium",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/damasco-turco-com-cobertura-de-chocolate-100g-1h7px/",
   "foto": {
@@ -4022,7 +4038,8 @@ window.PRODUTOS = [
    "granel",
    "granel/frutas-secas-e-desidratadas",
    "selecao-grao-nutri",
-   "cliente-vip"
+   "cliente-vip",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/damasco-turco-n2/",
   "foto": {
@@ -4105,7 +4122,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-bombom-de-morangui-baixo-teor-de-acucar/",
   "foto": {
@@ -4134,7 +4152,8 @@ window.PRODUTOS = [
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-com-chocolate-branco-sem-adicao-de-acucar-m4bma/",
   "foto": {
@@ -4162,7 +4181,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "snacks-premium",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-com-chocolate-branco-sem-adicao-de-acucar-100g-fsxq9/",
   "foto": {
@@ -4187,7 +4207,8 @@ window.PRODUTOS = [
   "nome": "Drageado de Avelã Gianduia Premium (Sem Adição de Açúcar) 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium"
+   "snacks-premium",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-gianduia-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -4218,7 +4239,8 @@ window.PRODUTOS = [
    "selecao-grao-nutri",
    "drageados",
    "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-gianduia-zero-adicao-de-acucar/",
   "foto": {
@@ -4247,7 +4269,8 @@ window.PRODUTOS = [
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-banoffe-sem-adicao-de-acucar-oo7fj/",
   "foto": {
@@ -4275,7 +4298,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "snacks-premium",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-banoffee-sem-adicao-de-acucar-100g-1a1nr/",
   "foto": {
@@ -4304,7 +4328,8 @@ window.PRODUTOS = [
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-cappuccino-sem-adicao-de-acucar-ljzkh/",
   "foto": {
@@ -4332,7 +4357,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "snacks-premium",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-cappuccino-sem-adicao-de-acucar-100g-1m5qi/",
   "foto": {
@@ -4496,7 +4522,8 @@ window.PRODUTOS = [
    "selecao-grao-nutri",
    "drageados",
    "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-morango-nevado-trufado-zero-adicao-de-acucar/",
   "foto": {
@@ -4580,7 +4607,8 @@ window.PRODUTOS = [
   "nome": "Drageado Pistache Green Premium (Sem Adição de Açúcar) 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium"
+   "snacks-premium",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-pistache-green-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -4610,7 +4638,8 @@ window.PRODUTOS = [
    "selecao-grao-nutri",
    "drageados",
    "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-pistache-green-sem-adicao-de-acucar/",
   "foto": {
@@ -5441,7 +5470,8 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/frutas-secas-e-desidratadas"
+   "granel/frutas-secas-e-desidratadas",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-cristalizadas/",
   "foto": {
@@ -5468,7 +5498,8 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "selecao-grao-nutri",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-vermelhas-liofilizadas-1uoi1/",
   "foto": {
@@ -5496,7 +5527,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-vermelhas-liofilizadas-drageadas-com-chocolate-branco-sem-adicao-de-acucar-1fera/",
   "foto": {
@@ -5524,7 +5556,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-vermelhas-liofilizadas-drageadas-com-chocolate-branco-premium-100g-sem-adicao-de-acucar-1boq6/",
   "foto": {
@@ -6180,7 +6213,8 @@ window.PRODUTOS = [
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
-   "drageados"
+   "drageados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/kiwi-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar1/",
   "foto": {
@@ -6205,7 +6239,8 @@ window.PRODUTOS = [
   "nome": "Kiwi Liofilizado Drageado com Chocolate ao Leite (Sem Adição de Açúcar) Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium"
+   "snacks-premium",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/kiwi-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar-premium-100g/",
   "foto": {
@@ -6548,7 +6583,8 @@ window.PRODUTOS = [
    "granel",
    "granel/queridinhos-da-grao",
    "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri"
+   "selecao-grao-nutri",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/manga-desidratada-1ur2c/",
   "foto": {
@@ -6831,7 +6867,8 @@ window.PRODUTOS = [
    "granel/frutas-secas-e-desidratadas",
    "selecao-grao-nutri",
    "cliente-vip",
-   "chips-selecionados"
+   "chips-selecionados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-chips-de-morango-e-jaca-liofilizados-1kg/",
   "foto": {
@@ -6970,7 +7007,8 @@ window.PRODUTOS = [
    "granel/frutas-secas-e-desidratadas",
    "selecao-grao-nutri",
    "cliente-vip",
-   "chips-selecionados"
+   "chips-selecionados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-frutas-desidratadas/",
   "foto": {
@@ -7001,7 +7039,8 @@ window.PRODUTOS = [
    "selecao-grao-nutri",
    "cliente-vip",
    "chips-selecionados",
-   "ingredientes-iogurte-natural-com-frutas-liofilizadas"
+   "ingredientes-iogurte-natural-com-frutas-liofilizadas",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-frutas-tropicais-liofilizadas/",
   "foto": {
@@ -7057,7 +7096,8 @@ window.PRODUTOS = [
    "selecao-grao-nutri",
    "cliente-vip",
    "chips-selecionados",
-   "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas"
+   "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-frutas-vermelhas-desidratadas-1kg/",
   "foto": {
@@ -7144,7 +7184,8 @@ window.PRODUTOS = [
    "granel/frutas-secas-e-desidratadas",
    "selecao-grao-nutri",
    "cliente-vip",
-   "chips-selecionados"
+   "chips-selecionados",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-kiwi-morango-e-jaca-frutas-crocantes-premium-12x6f/",
   "foto": {
@@ -7234,7 +7275,8 @@ window.PRODUTOS = [
    "drageados",
    "opcoes-sem-adicao-de-acucar",
    "especial-primeira-compra",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-morango-liofilizado-drageado-com-chocolate-branco-e-chocolate-ao-leite-sem-adicao-de-acucar/",
   "foto": {
@@ -7266,7 +7308,8 @@ window.PRODUTOS = [
    "cliente-vip",
    "chips-selecionados",
    "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "especial-primeira-compra",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-vegetais-desidratados-salgado/",
   "foto": {
@@ -7431,7 +7474,8 @@ window.PRODUTOS = [
   "categoria": "Snacks Premium",
   "cats": [
    "snacks-premium",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-morango-liofilizado-drageado-com-chocolate-ao-leite-e-chocolate-branco-sem-adicao-de-acucar-premium-100g1/",
   "foto": {
@@ -7461,7 +7505,8 @@ window.PRODUTOS = [
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
    "drageados",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-morango-liofilizado-drageado-com-chocolate-pink-com-hibisco-e-chocolate-branco-sem-adicao-de-acucar-9l1db/",
   "foto": {
@@ -7487,7 +7532,8 @@ window.PRODUTOS = [
   "categoria": "Snacks Premium",
   "cats": [
    "snacks-premium",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-morango-liofilizado-drageado-com-chocolate-pink-com-hibisco-e-chocolate-branco-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -7514,7 +7560,8 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/oleaginosas"
+   "granel/oleaginosas",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-nuts-agridoce/",
   "foto": {
@@ -7543,7 +7590,8 @@ window.PRODUTOS = [
    "granel/mais-vendidos",
    "granel/oleaginosas",
    "selecao-grao-nutri",
-   "cliente-vip"
+   "cliente-vip",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-nuts-premium/",
   "foto": {
@@ -7606,7 +7654,8 @@ window.PRODUTOS = [
    "cliente-vip",
    "chips-selecionados",
    "ingredientes-iogurte-natural-com-frutas-liofilizadas",
-   "opcoes-baixo-teor-de-acucar"
+   "opcoes-baixo-teor-de-acucar",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-1kg/",
   "foto": {
@@ -7632,7 +7681,8 @@ window.PRODUTOS = [
   "categoria": "Snacks Premium",
   "cats": [
    "snacks-premium",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar-premium-100g/",
   "foto": {
@@ -7664,7 +7714,8 @@ window.PRODUTOS = [
    "chips-selecionados",
    "drageados",
    "opcoes-sem-adicao-de-acucar",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar/",
   "foto": {
@@ -7690,7 +7741,8 @@ window.PRODUTOS = [
   "categoria": "Snacks Premium",
   "cats": [
    "snacks-premium",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-branco-sem-adicao-de-acucar-premium-100g1/",
   "foto": {
@@ -7722,7 +7774,8 @@ window.PRODUTOS = [
    "chips-selecionados",
    "drageados",
    "opcoes-sem-adicao-de-acucar",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-branco-sem-acucar/",
   "foto": {
@@ -7748,7 +7801,8 @@ window.PRODUTOS = [
   "categoria": "Snacks Premium",
   "cats": [
    "snacks-premium",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-pink-com-hibisco-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -7778,7 +7832,8 @@ window.PRODUTOS = [
    "granel/queridinhos-da-grao",
    "selecao-grao-nutri",
    "drageados",
-   "morango-drageado"
+   "morango-drageado",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-pink-e-hibisco-sem-adicao-de-acucar/",
   "foto": {
@@ -7803,7 +7858,8 @@ window.PRODUTOS = [
   "nome": "Morango Liofilizado Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium"
+   "snacks-premium",
+   "natal-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-premium-100g/",
   "foto": {
