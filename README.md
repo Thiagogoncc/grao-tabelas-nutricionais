@@ -81,3 +81,4 @@ Para rodar no computador: `cd sync`, `npm ci`, depois na pasta principal `node s
 - Não edite `site/index.html` nem `site/_headers`: os dois são gerados. Para mudar a página, edite `site/index.template.html`, `site/estilo.css`, `site/app.js` ou `site/cabeca.js` e rode `node sync/build.mjs` (a rodada de 10 minutos também roda).
 - `site/_headers.template` vira `site/_headers` com as regras de segurança da Cloudflare Pages. A proteção só aceita o código que está dentro da página; por isso o `_headers` precisa ser gerado de novo sempre que o código muda (o `build.mjs` faz isso).
 - `onest-latin.woff2` e `logo.webp` ficam guardados no navegador por 1 ano. Para trocar o logo, use um nome de arquivo diferente.
+
