@@ -4,28 +4,28 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 338
+  "total": 337
  },
  {
   "id": "granel/mais-vendidos",
   "nome": "Mais Vendidos",
   "pai": "granel",
-  "grupo": "destaque",
+  "grupo": "loja",
   "total": 70
  },
  {
   "id": "granel/queridinhos-da-grao",
   "nome": "Queridinhos da Grão",
   "pai": "granel",
-  "grupo": "destaque",
-  "total": 83
+  "grupo": "loja",
+  "total": 82
  },
  {
   "id": "granel/oleaginosas",
   "nome": "Oleaginosas",
   "pai": "granel",
   "grupo": "loja",
-  "total": 41
+  "total": 40
  },
  {
   "id": "granel/frutas-secas-e-desidratadas",
@@ -66,7 +66,7 @@ window.CATEGORIAS = [
   "id": "temperos/mais-vendidos1",
   "nome": "Mais Vendidos",
   "pai": "temperos",
-  "grupo": "destaque",
+  "grupo": "loja",
   "total": 17
  },
  {
@@ -103,146 +103,6 @@ window.CATEGORIAS = [
   "pai": null,
   "grupo": "loja",
   "total": 44
- },
- {
-  "id": "mercearia",
-  "nome": "Mercearia",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 16
- },
- {
-  "id": "mercearia/mais-vendidos2",
-  "nome": "Mais Vendidos",
-  "pai": "mercearia",
-  "grupo": "destaque",
-  "total": 4
- },
- {
-  "id": "mercearia/doces-barrinhas-e-biscoitos",
-  "nome": "Doces, Barrinhas e Biscoitos",
-  "pai": "mercearia",
-  "grupo": "destaque",
-  "total": 16
- },
- {
-  "id": "selecao-grao-nutri",
-  "nome": "Seleção Grão Nutri Pra Você",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 75
- },
- {
-  "id": "cliente-vip",
-  "nome": "Cliente Vip",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 66
- },
- {
-  "id": "chips-selecionados",
-  "nome": "Chips Selecionados",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 33
- },
- {
-  "id": "drageados",
-  "nome": "Drageados",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 28
- },
- {
-  "id": "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas",
-  "nome": "Ingredientes Overnight Protein com Chia e Frutas Vermelhas",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 5
- },
- {
-  "id": "ingredientes-brownie-fit-de-chocolate-70-com-castanhas",
-  "nome": "Ingredientes Brownie Fit de Chocolate 70% com Castanhas",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 6
- },
- {
-  "id": "ingredientes-cookie-proteico-de-pacoca-com-gotas-de-chocolate-70",
-  "nome": "Ingredientes Cookie Proteico de Paçoca com Gotas de Chocolate 70%",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 3
- },
- {
-  "id": "ingredientes-iogurte-natural-com-frutas-liofilizadas",
-  "nome": "Ingredientes Iogurte Natural Com Frutas Liofilizadas",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 5
- },
- {
-  "id": "ingredientes-guacamole-com-tempero-fit-e-chips-sabor-queijo-nacho",
-  "nome": "Ingredientes Guacamole com Tempero Fit e Chips Sabor Queijo Nacho",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 4
- },
- {
-  "id": "ingredientes-pao-de-queijo-funcional-com-chia-e-parmesao",
-  "nome": "Ingredientes Pão de Queijo Funcional com Chia e Parmesão",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 5
- },
- {
-  "id": "ingredientes-grao-de-bico-crocante-temperado-na-air-fryer",
-  "nome": "Ingredientes Grão-de-Bico Crocante Temperado na Air Fryer",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 4
- },
- {
-  "id": "ingredientes-quiche-fit-de-espinafre-com-farinha-de-aveia",
-  "nome": "Ingredientes Quiche Fit de Espinafre com Farinha de Aveia",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 3
- },
- {
-  "id": "opcoes-sem-adicao-de-acucar",
-  "nome": "Opções sem Adição de Açúcar",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 13
- },
- {
-  "id": "opcoes-baixo-teor-de-acucar",
-  "nome": "Opções Baixo Teor de Açúcar",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 7
- },
- {
-  "id": "especial-primeira-compra",
-  "nome": "Bem-vindo à Grão",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 23
- },
- {
-  "id": "morango-drageado",
-  "nome": "Morango Drageado",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 10
- },
- {
-  "id": "natal-da-grao",
-  "nome": "Natal da Grão",
-  "pai": null,
-  "grupo": "destaque",
-  "total": 49
  }
 ];
 window.PRODUTOS = [
@@ -253,10 +113,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "cliente-vip",
-   "ingredientes-brownie-fit-de-chocolate-70-com-castanhas",
-   "ingredientes-cookie-proteico-de-pacoca-com-gotas-de-chocolate-70"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/acucar-de-coco/",
   "foto": {
@@ -308,8 +165,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "cliente-vip"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/acucar-mascavo-organico/",
   "foto": {
@@ -363,8 +219,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/frutas-secas-e-desidratadas",
-   "cliente-vip"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/ameixa-sem-caroco-tradicional-110-132/",
   "foto": {
@@ -378,33 +233,6 @@ window.PRODUTOS = [
     "w": 1000,
     "h": 1000,
     "confianca": 0.92,
-    "metodo": "pixel+ocr"
-   }
-  ],
-  "status": "ok"
- },
- {
-  "id": "321319987",
-  "slug": "amendoa-confeitada-color",
-  "nome": "Amêndoa Confeitada Colorida",
-  "categoria": "A Granel",
-  "cats": [
-   "granel",
-   "granel/queridinhos-da-grao",
-   "granel/oleaginosas"
-  ],
-  "urlLoja": "https://graonutriworld.com.br/produtos/amendoa-confeitada-color/",
-  "foto": {
-   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-6-a11e8ab102fc95d81017910472976995",
-   "w": 1254,
-   "h": 1254
-  },
-  "tabelas": [
-   {
-    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/amandoa-confeitada-color-3caa224c7c104390c917936313577176",
-    "w": 1000,
-    "h": 1000,
-    "confianca": 0.97,
     "metodo": "pixel+ocr"
    }
   ],
@@ -935,8 +763,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/mais-vendidos",
-   "cliente-vip"
+   "granel/mais-vendidos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/aveia-farelo/",
   "foto": {
@@ -962,11 +789,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/mais-vendidos",
-   "cliente-vip",
-   "ingredientes-brownie-fit-de-chocolate-70-com-castanhas",
-   "ingredientes-cookie-proteico-de-pacoca-com-gotas-de-chocolate-70",
-   "ingredientes-quiche-fit-de-espinafre-com-farinha-de-aveia"
+   "granel/mais-vendidos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/aveia-farinha/",
   "foto": {
@@ -992,9 +815,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/mais-vendidos",
-   "cliente-vip",
-   "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas"
+   "granel/mais-vendidos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/aveia-flocos-finos/",
   "foto": {
@@ -1020,9 +841,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/mais-vendidos",
-   "cliente-vip",
-   "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas"
+   "granel/mais-vendidos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/aveia-flocos-grossos/",
   "foto": {
@@ -1048,11 +867,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/mais-vendidos",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "especial-primeira-compra"
+   "granel/mais-vendidos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/banana-chips-acucar-e-canela/",
   "foto": {
@@ -1079,11 +894,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/banana-chips-crocante-snack-doce-e-natural-a0r0u/",
   "foto": {
@@ -1135,10 +946,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "cliente-vip",
-   "chips-selecionados",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/banana-chips-oregano/",
   "foto": {
@@ -1191,10 +999,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "especial-primeira-compra"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/banana-chips-sabor-bacon1/",
   "foto": {
@@ -1246,11 +1051,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/banana-chips-salsa-e-cebola/",
   "foto": {
@@ -1301,10 +1102,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/mais-vendidos2",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/banana-cristalizada/",
   "foto": {
@@ -1356,9 +1154,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/bananinha-com-chocolate-tradicional/",
   "foto": {
@@ -1384,10 +1180,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/mais-vendidos2",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-amanteigado-bambole-recheado-com-goiabada/",
   "foto": {
@@ -1413,9 +1206,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-amanteigado-bambole-sem-recheio/",
   "foto": {
@@ -1441,9 +1232,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-amanteigado-beijinho-de-freira/",
   "foto": {
@@ -1469,9 +1258,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-amanteigado-florzinha/",
   "foto": {
@@ -1497,10 +1284,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/mais-vendidos2",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-amanteigado-uga-uga-recheado-goiabada/",
   "foto": {
@@ -1526,9 +1310,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-champanhota-de-canela/",
   "foto": {
@@ -1554,10 +1336,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos",
-   "cliente-vip"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-cookies-de-baunilha-com-gotas-de-chocolate/",
   "foto": {
@@ -1583,9 +1362,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-cookies-de-linhaca-e-castanha-caju/",
   "foto": {
@@ -1611,9 +1388,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-de-linhaca-e-acafrao/",
   "foto": {
@@ -1639,9 +1414,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-gravatinha-tradicional-recheada-com-goiabada/",
   "foto": {
@@ -1667,9 +1440,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-palito-de-chocolate/",
   "foto": {
@@ -1695,10 +1466,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/blueberry-desidratado-mirtilo/",
   "foto": {
@@ -1742,8 +1510,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "cliente-vip"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/cacau-em-po-alcalino-100-puro/",
   "foto": {
@@ -1769,8 +1536,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "ingredientes-brownie-fit-de-chocolate-70-com-castanhas"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/cacau-em-po-natural/",
   "foto": {
@@ -1797,8 +1563,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "chas",
-   "cliente-vip"
+   "chas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/camomila-flores/",
   "foto": {
@@ -1825,8 +1590,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "temperos",
-   "temperos/especiarias",
-   "cliente-vip"
+   "temperos/especiarias"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/canela-em-pau-6cm/",
   "foto": {
@@ -1871,8 +1635,7 @@ window.PRODUTOS = [
   "categoria": "Chás",
   "cats": [
    "granel",
-   "chas",
-   "cliente-vip"
+   "chas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/capim-limao/",
   "foto": {
@@ -1899,10 +1662,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/oleaginosas",
-   "cliente-vip",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-caramelizada-com-coco/",
   "foto": {
@@ -1929,8 +1689,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/oleaginosas",
-   "cliente-vip"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-caramelizada-c-gergelim/",
   "foto": {
@@ -1983,8 +1742,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-caramelizada-com-mel/",
   "foto": {
@@ -2004,11 +1762,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/oleaginosas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-slw-torrada-salgada/",
   "foto": {
@@ -2035,11 +1789,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-slw-torrada-sem-sal/",
   "foto": {
@@ -2092,9 +1842,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "cliente-vip",
-   "ingredientes-brownie-fit-de-chocolate-70-com-castanhas"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-quebrada-sem-sal/",
   "foto": {
@@ -2121,8 +1869,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "cliente-vip"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-w1-torrada-salgada1/",
   "foto": {
@@ -2149,8 +1896,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "cliente-vip"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-de-caju-w1-torrada-sem-sal/",
   "foto": {
@@ -2177,8 +1923,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "cliente-vip"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-do-para-large/",
   "foto": {
@@ -2205,10 +1950,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "cliente-vip",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/castanha-do-para-media/",
   "foto": {
@@ -2287,8 +2029,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "chas",
-   "cliente-vip"
+   "chas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/cavalinha/",
   "foto": {
@@ -2341,10 +2082,7 @@ window.PRODUTOS = [
   "categoria": "Temperos",
   "cats": [
    "granel",
-   "temperos",
-   "ingredientes-guacamole-com-tempero-fit-e-chips-sabor-queijo-nacho",
-   "ingredientes-grao-de-bico-crocante-temperado-na-air-fryer",
-   "ingredientes-quiche-fit-de-espinafre-com-farinha-de-aveia"
+   "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/cebola-em-po/",
   "foto": {
@@ -2397,8 +2135,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "chas",
-   "cliente-vip"
+   "chas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/cha-verde-tradicional/",
   "foto": {
@@ -2426,8 +2163,7 @@ window.PRODUTOS = [
    "granel",
    "temperos",
    "temperos/mais-vendidos1",
-   "temperos/selecao-especial-de-temperos",
-   "cliente-vip"
+   "temperos/selecao-especial-de-temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chimichurri-com-alho/",
   "foto": {
@@ -2453,8 +2189,7 @@ window.PRODUTOS = [
   "categoria": "Temperos",
   "cats": [
    "granel",
-   "temperos",
-   "cliente-vip"
+   "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chimichurri-com-limao/",
   "foto": {
@@ -2509,8 +2244,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "temperos",
-   "temperos/caldos-e-mix-culinarios",
-   "cliente-vip"
+   "temperos/caldos-e-mix-culinarios"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chimichurri-com-pimenta-tradicional/",
   "foto": {
@@ -2619,11 +2353,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-abobora-desidratados-1kg/",
   "foto": {
@@ -2674,9 +2404,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-banana-com-leite-ninho/",
   "foto": {
@@ -2727,9 +2455,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "chips-selecionados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-banana-com-paprica-14hv5/",
   "foto": {
@@ -2747,9 +2473,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-banana-sabor-churrasco-qmmjh/",
   "foto": {
@@ -2767,9 +2491,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-batata-doce-com-lemon-pepper/",
   "foto": {
@@ -2820,9 +2542,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-batata-mexicana-cebola-e-salsa/",
   "foto": {
@@ -2848,8 +2568,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-beterraba/",
   "foto": {
@@ -2901,11 +2620,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-cenoura/",
   "foto": {
@@ -2957,10 +2672,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-jaca-1kg/",
   "foto": {
@@ -3012,12 +2724,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "ingredientes-iogurte-natural-com-frutas-liofilizadas",
-   "opcoes-baixo-teor-de-acucar"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-kiwi-1kg/",
   "foto": {
@@ -3068,9 +2775,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-macaxeira-sabor-cebola-e-salsa/",
   "foto": {
@@ -3123,11 +2828,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "ingredientes-guacamole-com-tempero-fit-e-chips-sabor-queijo-nacho",
-   "especial-primeira-compra"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-de-mandioca-sabor-queijo-nacho/",
   "foto": {
@@ -3178,8 +2879,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-abacaxi-1ov13/",
   "foto": {
@@ -3232,8 +2932,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-acai/",
   "foto": {
@@ -3259,8 +2958,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-acucar-mascavo-e-chocolate-zero/",
   "foto": {
@@ -3363,9 +3061,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-leite-ninho/",
   "foto": {
@@ -3418,8 +3114,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-ovo-maltine/",
   "foto": {
@@ -3445,10 +3140,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-em-lascas/",
   "foto": {
@@ -3666,10 +3358,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/mais-vendidos2",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-cookies-de-chocolate-e-linhaca/",
   "foto": {
@@ -3950,8 +3639,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "temperos",
-   "cliente-vip"
+   "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/curcuma-moida-premium/",
   "foto": {
@@ -3978,10 +3666,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/damasco-turco-com-cobertura-de-chocolate-1veg8/",
   "foto": {
@@ -4008,9 +3693,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "snacks-premium",
-   "drageados",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/damasco-turco-com-cobertura-de-chocolate-100g-1h7px/",
   "foto": {
@@ -4036,10 +3719,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/damasco-turco-n2/",
   "foto": {
@@ -4091,10 +3771,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-blue-ice-sem-adicao-de-acucar/",
   "foto": {
@@ -4120,10 +3797,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-bombom-de-morangui-baixo-teor-de-acucar/",
   "foto": {
@@ -4150,10 +3824,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-com-chocolate-branco-sem-adicao-de-acucar-m4bma/",
   "foto": {
@@ -4180,9 +3851,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "snacks-premium",
-   "drageados",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-com-chocolate-branco-sem-adicao-de-acucar-100g-fsxq9/",
   "foto": {
@@ -4207,8 +3876,7 @@ window.PRODUTOS = [
   "nome": "Drageado de Avelã Gianduia Premium (Sem Adição de Açúcar) 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-gianduia-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -4235,12 +3903,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-gianduia-zero-adicao-de-acucar/",
   "foto": {
@@ -4267,10 +3930,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-banoffe-sem-adicao-de-acucar-oo7fj/",
   "foto": {
@@ -4297,9 +3957,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "snacks-premium",
-   "drageados",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-banoffee-sem-adicao-de-acucar-100g-1a1nr/",
   "foto": {
@@ -4326,10 +3984,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-cappuccino-sem-adicao-de-acucar-ljzkh/",
   "foto": {
@@ -4356,9 +4011,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "snacks-premium",
-   "drageados",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-cappuccino-sem-adicao-de-acucar-100g-1m5qi/",
   "foto": {
@@ -4410,9 +4063,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-damasco-cafe-e-laranja-zero-adicao-de-acucar/",
   "foto": {
@@ -4463,10 +4114,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-limao-siciliano-com-chocolate-branco-sem-adicao-de-acucar/",
   "foto": {
@@ -4518,12 +4166,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-morango-nevado-trufado-zero-adicao-de-acucar/",
   "foto": {
@@ -4549,11 +4192,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "opcoes-baixo-teor-de-acucar",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-mousse-de-maracuja-baixo-teor-de-acucar/",
   "foto": {
@@ -4579,10 +4218,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "opcoes-baixo-teor-de-acucar"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-mousse-de-morango-baixo-teor-de-acucar/",
   "foto": {
@@ -4607,8 +4243,7 @@ window.PRODUTOS = [
   "nome": "Drageado Pistache Green Premium (Sem Adição de Açúcar) 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-pistache-green-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -4634,12 +4269,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-pistache-green-sem-adicao-de-acucar/",
   "foto": {
@@ -4666,10 +4296,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "drageados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/drageado-sabor-acai-baixo-teor-de-acucar/",
   "foto": {
@@ -4858,9 +4485,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/farinhas-e-fibras",
-   "selecao-grao-nutri",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/farinha-de-amendoa/",
   "foto": {
@@ -4964,8 +4589,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/farinhas-e-fibras",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/farinha-de-banana-verde/",
   "foto": {
@@ -5046,8 +4670,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/farinhas-e-fibras",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/farinha-de-beterraba/",
   "foto": {
@@ -5178,8 +4801,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/farinhas-e-fibras",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/farinha-de-linhaca-dourada/",
   "foto": {
@@ -5206,8 +4828,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/farinhas-e-fibras",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/farinha-de-linhaca-marrom/",
   "foto": {
@@ -5390,9 +5011,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/farinhas-e-fibras",
-   "selecao-grao-nutri",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/farinha-de-maca-fibras/",
   "foto": {
@@ -5470,8 +5089,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/frutas-secas-e-desidratadas",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-cristalizadas/",
   "foto": {
@@ -5497,9 +5115,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-vermelhas-liofilizadas-1uoi1/",
   "foto": {
@@ -5525,10 +5141,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-vermelhas-liofilizadas-drageadas-com-chocolate-branco-sem-adicao-de-acucar-1fera/",
   "foto": {
@@ -5554,10 +5167,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/frutas-vermelhas-liofilizadas-drageadas-com-chocolate-branco-premium-100g-sem-adicao-de-acucar-1boq6/",
   "foto": {
@@ -5922,8 +5532,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/cafe-da-manha",
-   "selecao-grao-nutri"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/granola-premium-com-cereja-desidratada/",
   "foto": {
@@ -5950,8 +5559,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/cafe-da-manha",
-   "selecao-grao-nutri"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/granola-premium-com-frutas-vermelhas-desidratadas/",
   "foto": {
@@ -6004,8 +5612,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/cafe-da-manha",
-   "selecao-grao-nutri"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/granola-premium-zero-com-morango-e-kiwi-lioflizados/",
   "foto": {
@@ -6049,8 +5656,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/graos-e-sementes",
-   "ingredientes-grao-de-bico-crocante-temperado-na-air-fryer"
+   "granel/graos-e-sementes"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/grao-de-bico-graudo/",
   "foto": {
@@ -6130,9 +5736,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "chas",
-   "selecao-grao-nutri",
-   "cliente-vip"
+   "chas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/hibisco-em-flores/",
   "foto": {
@@ -6211,10 +5815,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/kiwi-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar1/",
   "foto": {
@@ -6239,8 +5840,7 @@ window.PRODUTOS = [
   "nome": "Kiwi Liofilizado Drageado com Chocolate ao Leite (Sem Adição de Açúcar) Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/kiwi-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar-premium-100g/",
   "foto": {
@@ -6528,8 +6128,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/farinhas-e-fibras",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/farinha-de-maca-peruana-preta/",
   "foto": {
@@ -6582,9 +6181,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/manga-desidratada-1ur2c/",
   "foto": {
@@ -6678,8 +6275,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-chips-de-beterraba-com-abobora-crocante/",
   "foto": {
@@ -6730,8 +6326,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-chips-de-beterraba-com-cenoura-crocante/",
   "foto": {
@@ -6775,11 +6370,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-chips-de-cenoura-com-abobora/",
   "foto": {
@@ -6831,12 +6422,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "ingredientes-iogurte-natural-com-frutas-liofilizadas",
-   "opcoes-baixo-teor-de-acucar",
-   "especial-primeira-compra"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-chips-de-morango-com-banana-1sumo/",
   "foto": {
@@ -6864,11 +6450,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-chips-de-morango-e-jaca-liofilizados-1kg/",
   "foto": {
@@ -6920,8 +6502,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-coco-caramelizado-com-leite-ninho-e-coco-caramelizado-com-ovo-maltine/",
   "foto": {
@@ -6948,12 +6529,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/chips-batata-doce-mix/",
   "foto": {
@@ -7004,11 +6580,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-frutas-desidratadas/",
   "foto": {
@@ -7035,12 +6607,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "ingredientes-iogurte-natural-com-frutas-liofilizadas",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-frutas-tropicais-liofilizadas/",
   "foto": {
@@ -7092,12 +6659,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-frutas-vermelhas-desidratadas-1kg/",
   "foto": {
@@ -7150,10 +6712,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-jaca-e-kiwi-chips-frutas-crocantes-naturais-y41k3/",
   "foto": {
@@ -7181,11 +6740,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-kiwi-morango-e-jaca-frutas-crocantes-premium-12x6f/",
   "foto": {
@@ -7237,12 +6792,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "ingredientes-iogurte-natural-com-frutas-liofilizadas",
-   "opcoes-baixo-teor-de-acucar"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-kiwi-e-morango-chips-liofilizados/",
   "foto": {
@@ -7269,14 +6819,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra",
-   "morango-drageado",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-morango-liofilizado-drageado-com-chocolate-branco-e-chocolate-ao-leite-sem-adicao-de-acucar/",
   "foto": {
@@ -7303,13 +6846,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "opcoes-sem-adicao-de-acucar",
-   "especial-primeira-compra",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-de-vegetais-desidratados-salgado/",
   "foto": {
@@ -7361,9 +6898,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-drageado-gianduia-e-drageado-de-avela-com-chocolate-branco-kmrli/",
   "foto": {
@@ -7390,8 +6925,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "snacks-premium",
-   "drageados"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-drageado-gianduia-e-drageado-de-avela-com-chocolate-branco-100g-5fyoj/",
   "foto": {
@@ -7444,11 +6978,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "opcoes-baixo-teor-de-acucar"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-kiwi-chips-com-banana-chips-frutas-crocantes-naturais-123gk/",
   "foto": {
@@ -7473,9 +7003,7 @@ window.PRODUTOS = [
   "nome": "Mix Morango Liofilizado Drageado Com Chocolate Ao Leite e Chocolate Branco (Sem Adição de Açúcar) Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "morango-drageado",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-morango-liofilizado-drageado-com-chocolate-ao-leite-e-chocolate-branco-sem-adicao-de-acucar-premium-100g1/",
   "foto": {
@@ -7502,11 +7030,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "morango-drageado",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-morango-liofilizado-drageado-com-chocolate-pink-com-hibisco-e-chocolate-branco-sem-adicao-de-acucar-9l1db/",
   "foto": {
@@ -7531,9 +7055,7 @@ window.PRODUTOS = [
   "nome": "Mix Morango Liofilizado Drageado com Chocolate Pink com Hibisco e Chocolate Branco Premium (Sem Adição de Açúcar) 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "morango-drageado",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-morango-liofilizado-drageado-com-chocolate-pink-com-hibisco-e-chocolate-branco-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -7560,8 +7082,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/oleaginosas",
-   "natal-da-grao"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-nuts-agridoce/",
   "foto": {
@@ -7588,10 +7109,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "natal-da-grao"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-nuts-premium/",
   "foto": {
@@ -7618,10 +7136,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/mix-nuts-tradicional/",
   "foto": {
@@ -7649,13 +7164,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "cliente-vip",
-   "chips-selecionados",
-   "ingredientes-iogurte-natural-com-frutas-liofilizadas",
-   "opcoes-baixo-teor-de-acucar",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-1kg/",
   "foto": {
@@ -7680,9 +7189,7 @@ window.PRODUTOS = [
   "nome": "Morango Liofilizado Drageado Com Chocolate Ao Leite (Sem Adição de Açúcar) Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "morango-drageado",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar-premium-100g/",
   "foto": {
@@ -7709,13 +7216,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar",
-   "morango-drageado",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-ao-leite-sem-adicao-de-acucar/",
   "foto": {
@@ -7740,9 +7241,7 @@ window.PRODUTOS = [
   "nome": "Morango Liofilizado Drageado Com Chocolate Branco (Sem Adição de Açúcar) Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "morango-drageado",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-branco-sem-adicao-de-acucar-premium-100g1/",
   "foto": {
@@ -7769,13 +7268,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/queridinhos-da-grao",
-   "granel/frutas-secas-e-desidratadas",
-   "selecao-grao-nutri",
-   "chips-selecionados",
-   "drageados",
-   "opcoes-sem-adicao-de-acucar",
-   "morango-drageado",
-   "natal-da-grao"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-branco-sem-acucar/",
   "foto": {
@@ -7800,9 +7293,7 @@ window.PRODUTOS = [
   "nome": "Morango Liofilizado Drageado Com Chocolate Pink Com Hibisco Premium (Sem Adição De Açúcar) 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "morango-drageado",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-pink-com-hibisco-premium-sem-adicao-de-acucar-100g/",
   "foto": {
@@ -7829,11 +7320,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/queridinhos-da-grao",
-   "selecao-grao-nutri",
-   "drageados",
-   "morango-drageado",
-   "natal-da-grao"
+   "granel/queridinhos-da-grao"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-pink-e-hibisco-sem-adicao-de-acucar/",
   "foto": {
@@ -7858,8 +7345,7 @@ window.PRODUTOS = [
   "nome": "Morango Liofilizado Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "snacks-premium",
-   "natal-da-grao"
+   "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-premium-100g/",
   "foto": {
@@ -7939,8 +7425,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "cliente-vip"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/nozes-mariposa-inteira/",
   "foto": {
@@ -7966,8 +7451,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/oleaginosas",
-   "ingredientes-brownie-fit-de-chocolate-70-com-castanhas"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/nozes-mariposa-quartilhos/",
   "foto": {
@@ -8020,9 +7504,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "temperos",
-   "temperos/especiarias",
-   "ingredientes-pao-de-queijo-funcional-com-chia-e-parmesao",
-   "ingredientes-quiche-fit-de-espinafre-com-farinha-de-aveia"
+   "temperos/especiarias"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/oregano-peruano-em-flocos/",
   "foto": {
@@ -8050,10 +7532,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "temperos",
-   "temperos/especiarias",
-   "cliente-vip",
-   "ingredientes-pao-de-queijo-funcional-com-chia-e-parmesao",
-   "ingredientes-grao-de-bico-crocante-temperado-na-air-fryer"
+   "temperos/especiarias"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/paprica-defumada/",
   "foto": {
@@ -8080,8 +7559,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "temperos",
-   "temperos/mais-vendidos1",
-   "ingredientes-guacamole-com-tempero-fit-e-chips-sabor-queijo-nacho"
+   "temperos/mais-vendidos1"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/paprica-defumada-picante/",
   "foto": {
@@ -8163,8 +7641,7 @@ window.PRODUTOS = [
   "categoria": "Chás",
   "cats": [
    "granel",
-   "chas",
-   "cliente-vip"
+   "chas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/passiflora/",
   "foto": {
@@ -8418,9 +7895,7 @@ window.PRODUTOS = [
   "nome": "Pingo De Chocolate 70% Cacau",
   "categoria": "A Granel",
   "cats": [
-   "granel",
-   "ingredientes-brownie-fit-de-chocolate-70-com-castanhas",
-   "ingredientes-cookie-proteico-de-pacoca-com-gotas-de-chocolate-70"
+   "granel"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/pingo-de-chocolate-70-cacau/",
   "foto": {
@@ -8439,8 +7914,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/oleaginosas",
-   "cliente-vip"
+   "granel/oleaginosas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/pistache-torrado-s-casca-s-sal/",
   "foto": {
@@ -8843,9 +8317,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "granel/queridinhos-da-grao",
-   "granel/farinhas-e-fibras",
-   "selecao-grao-nutri",
-   "cliente-vip"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/psyllium-em-flocos/",
   "foto": {
@@ -9000,9 +8472,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/rosquinha-de-milho-com-erva-doce/",
   "foto": {
@@ -9028,9 +8498,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/cafe-da-manha",
-   "mercearia",
-   "mercearia/doces-barrinhas-e-biscoitos"
+   "granel/cafe-da-manha"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/rosquinha-girassol-leite/",
   "foto": {
@@ -9134,9 +8602,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "granel/mais-vendidos",
-   "granel/graos-e-sementes",
-   "ingredientes-overnight-protein-com-chia-e-frutas-vermelhas",
-   "ingredientes-pao-de-queijo-funcional-com-chia-e-parmesao"
+   "granel/graos-e-sementes"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/semente-de-chia-premium/",
   "foto": {
@@ -9346,8 +8812,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/frutas-secas-e-desidratadas",
-   "cliente-vip"
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tamara-com-caroco-jumbo/",
   "foto": {
@@ -9391,8 +8856,7 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/farinhas-e-fibras",
-   "ingredientes-pao-de-queijo-funcional-com-chia-e-parmesao"
+   "granel/farinhas-e-fibras"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tapioca-granulada/",
   "foto": {
@@ -9574,8 +9038,7 @@ window.PRODUTOS = [
    "granel",
    "temperos",
    "temperos/mais-vendidos1",
-   "temperos/selecao-especial-de-temperos",
-   "cliente-vip"
+   "temperos/selecao-especial-de-temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tempero-cebola-salsa-e-alho/",
   "foto": {
@@ -9657,8 +9120,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "temperos",
-   "temperos/selecao-especial-de-temperos",
-   "cliente-vip"
+   "temperos/selecao-especial-de-temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tempero-chilli/",
   "foto": {
@@ -9740,8 +9202,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "temperos",
-   "temperos/mais-vendidos1",
-   "ingredientes-pao-de-queijo-funcional-com-chia-e-parmesao"
+   "temperos/mais-vendidos1"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tempero-ervas-finas/",
   "foto": {
@@ -9796,9 +9257,7 @@ window.PRODUTOS = [
    "granel",
    "granel/mais-vendidos",
    "temperos",
-   "temperos/caldos-e-mix-culinarios",
-   "ingredientes-guacamole-com-tempero-fit-e-chips-sabor-queijo-nacho",
-   "ingredientes-grao-de-bico-crocante-temperado-na-air-fryer"
+   "temperos/caldos-e-mix-culinarios"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tempero-fit-completo/",
   "foto": {
@@ -9853,8 +9312,7 @@ window.PRODUTOS = [
   "cats": [
    "granel",
    "temperos",
-   "temperos/selecao-especial-de-temperos",
-   "cliente-vip"
+   "temperos/selecao-especial-de-temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tempero-fit-frango/",
   "foto": {
