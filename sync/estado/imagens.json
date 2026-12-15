@@ -1451,6 +1451,28 @@
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
  },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/7fb1e3e6861a6fcfdf45e8b48b1a0f81-557c876ff9337cd51d17927727645509": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0,
+   "escuro": 0.169,
+   "saturacao": 0.795,
+   "borda": 0.028,
+   "linhas": 0,
+   "cores4": 0.291,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 1254,
+  "h": 1254,
+  "v": 2,
+  "em": "2026-12-15T18:51:01.755Z"
+ },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/848a20aa39e1e8ecd2664e80e57bef3d-181df770b8fb6cd86517945121389326": {
   "tipo": "produto",
   "confianca": 0.95,
@@ -18721,6 +18743,28 @@
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
  },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/fa2dac9577114d28f6f22d9b7af4c809-159eac147ef9428bdd17927727673920": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.016,
+   "escuro": 0.189,
+   "saturacao": 0.639,
+   "borda": 0.035,
+   "linhas": 0,
+   "cores4": 0.274,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 1254,
+  "h": 1254,
+  "v": 2,
+  "em": "2026-12-15T18:51:01.755Z"
+ },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/fa58be67f6fb6c54bfc5bb5cc264bb03-802f2489df5005e98917968470733511": {
   "tipo": "produto",
   "confianca": 0.95,
@@ -24022,6 +24066,28 @@
   "h": 1000,
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/mix-coco-caramelizado-com-morango-e-coco-caramelizado-com-ovomaltine-7311982c099f67885917936360155496": {
+  "tipo": "tabela",
+  "confianca": 0.97,
+  "metodo": "pixel+ocr",
+  "medidas": {
+   "branco": 0.002,
+   "escuro": 0.352,
+   "saturacao": 0.773,
+   "borda": 0.035,
+   "linhas": 0,
+   "cores4": 0.654,
+   "leituras": 1,
+   "termos": 10,
+   "titulo": true,
+   "energia": true
+  },
+  "webp": true,
+  "w": 1000,
+  "h": 1000,
+  "v": 2,
+  "em": "2026-12-15T18:51:01.755Z"
  },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/mix-de-batata-doce-chips-premium-2-30823ceca87febedbd17884067024509": {
   "tipo": "produto",

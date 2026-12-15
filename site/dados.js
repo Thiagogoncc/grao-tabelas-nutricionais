@@ -4,7 +4,7 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 334
+  "total": 339
  },
  {
   "id": "granel/mais-vendidos",
@@ -18,7 +18,7 @@ window.CATEGORIAS = [
   "nome": "Queridinhos da Grão",
   "pai": "granel",
   "grupo": "loja",
-  "total": 82
+  "total": 83
  },
  {
   "id": "granel/oleaginosas",
@@ -102,7 +102,7 @@ window.CATEGORIAS = [
   "nome": "Snacks Premium",
   "pai": null,
   "grupo": "loja",
-  "total": 44
+  "total": 45
  }
 ];
 window.PRODUTOS = [
@@ -2904,6 +2904,7 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado com Abacaxi Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
+   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-abacaxi-premium-100g-10las/",
@@ -3085,6 +3086,7 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado Com Leite Ninho Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
+   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-leite-ninho-premium-100g-1sz1j/",
@@ -3096,6 +3098,32 @@ window.PRODUTOS = [
   "tabelas": [
    {
     "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/coco-caramelizado-com-leite-ninho-3647e386eadc58873117936341842896-1024-1024-1-e706e3b2cde28e48dd17952086976567",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.97,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "id": "381421980",
+  "slug": "coco-caramelizado-com-morango-premium-100g-acfx7",
+  "nome": "Coco Caramelizado com Morango Premium 100g",
+  "categoria": "Snacks Premium",
+  "cats": [
+   "granel",
+   "snacks-premium"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-morango-premium-100g-acfx7/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/3b4529b39e60bd8e5d188f1792d0a876-a35adae341b734eb5717948478377799",
+   "w": 980,
+   "h": 980
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/coco-caramelizado-com-morango-d1d20f95f09cda17c917936341448415-1024-1024-2-d9ce7ebae0fbcab77817952085885957",
     "w": 1000,
     "h": 1000,
     "confianca": 0.97,
@@ -6520,6 +6548,32 @@ window.PRODUTOS = [
   "status": "ok"
  },
  {
+  "id": "376255549",
+  "slug": "mix-coco-caramelizado-com-morango-e-coco-caramelizado-com-ovomaltine-d4q6t",
+  "nome": "Mix Coco Caramelizado com Morango e Coco Caramelizado com Ovomaltine",
+  "categoria": "A Granel",
+  "cats": [
+   "granel",
+   "granel/queridinhos-da-grao"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/mix-coco-caramelizado-com-morango-e-coco-caramelizado-com-ovomaltine-d4q6t/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/7fb1e3e6861a6fcfdf45e8b48b1a0f81-557c876ff9337cd51d17927727645509",
+   "w": 1254,
+   "h": 1254
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/mix-coco-caramelizado-com-morango-e-coco-caramelizado-com-ovomaltine-7311982c099f67885917936360155496",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.97,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
   "id": "319488121",
   "slug": "chips-batata-doce-mix",
   "nome": "Mix De Batata Doce Chips",
@@ -7822,6 +7876,7 @@ window.PRODUTOS = [
   "nome": "Pimenta Preta Em Grãos",
   "categoria": "Temperos",
   "cats": [
+   "granel",
    "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/pimenta-preta-em-graos/",
