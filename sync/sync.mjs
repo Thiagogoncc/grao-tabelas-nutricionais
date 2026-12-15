@@ -215,11 +215,16 @@ export async function rodada({
   produtos.sort((a, b) => a.nome.localeCompare(b.nome, "pt") || a.id.localeCompare(b.id));
 
   // Arvore: ordem do menu, so categoria com produto na pagina (subcategoria conta no pai).
+  // Filtro de categorias = so o que aparece no menu da loja (aba Categorias); vitrines e categorias fora do menu nao entram.
+  if (cat.arvore) {
+    const doMenu = new Set([...cat.arvore.cats.values()].filter((c) => c.menu).map((c) => c.id));
+    for (const p of produtos) p.cats = (p.cats || []).filter((c) => doMenu.has(c));
+  }
   const total = new Map();
   for (const p of produtos) for (const c of p.cats) total.set(c, (total.get(c) || 0) + 1);
   const categorias = cat.arvore
-    ? [...cat.arvore.cats.values()].filter((c) => total.get(c.id)).sort((a, b) => a.ordem - b.ordem)
-      .map((c) => ({ id: c.id, nome: c.nome, pai: c.pai, grupo: grupoDe(c, config), total: total.get(c.id) }))
+    ? [...cat.arvore.cats.values()].filter((c) => c.menu && total.get(c.id)).sort((a, b) => a.ordem - b.ordem)
+      .map((c) => ({ id: c.id, nome: c.nome, pai: c.pai, grupo: "loja", total: total.get(c.id) }))
     : [];
 
   // Tudo calculado: so agora grava.

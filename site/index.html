@@ -33,6 +33,7 @@
   --raio-chip:4px;            /* a.btn-variant (200g, 500g, 1kg): border-radius 4px; selecionado: fundo #323235, texto branco, peso 700 */
   --texto-2:rgba(50,50,53,.82); /* texto de apoio: o mesmo texto da loja a 82% (derivado, 6,4:1 sobre branco) */
   --hover-claro:rgba(50,50,53,.05); /* hover de linha e chip: um véu do próprio texto da loja (derivado) */
+  --foco:#B8860B;             /* anel de foco: ouro escuro, 3,3:1 sobre branco (derivado do ouro da loja, em lugar do contorno preto) */
   --f:150ms linear;
   color-scheme:light;
 }
@@ -48,7 +49,7 @@ html[data-qr] .pag,html[data-qr] .rodape{visibility:hidden} /* e a página apare
 a{color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .ic{width:22px;height:22px;flex:none}
-:focus-visible{outline:3px solid var(--texto);outline-offset:2px}
+:focus-visible{outline:2px solid var(--foco);outline-offset:2px}
 html:has(dialog[open]){overflow:hidden}
 
 /* Faixa do topo e cabeçalho (a loja: faixa preta com texto amarelo e cabeçalho branco com o logo) */
@@ -63,7 +64,7 @@ h1{margin:4px 0 16px;font-size:28px;line-height:1.2;font-weight:500}
 
 /* Busca (a loja: caixa com borda amarela de 1px, fundo levemente cinza, sem raio, lupa à direita) */
 .campo{display:flex;align-items:center;height:52px;border:1px solid var(--amarelo);border-radius:0;background:var(--campo-fundo)}
-.campo:focus-within{outline:3px solid var(--texto);outline-offset:2px}
+.campo:focus-within{outline:0;border-color:var(--foco);box-shadow:0 0 0 1px var(--foco)} /* foco: a própria borda da caixa fica dourada e mais grossa, sem contorno preto */
 .campo input{flex:1;min-width:0;height:100%;padding:0 12px 0 15px;border:0;background:none;color:var(--campo-texto);font-size:16px;outline:0}
 .campo input::placeholder{color:var(--texto-2);opacity:1}
 .campo input::-webkit-search-cancel-button{display:none}

@@ -58,7 +58,7 @@ test("exclusao por categoria raiz: suplemento fica fora, mesmo estando tambem em
   assert.deepEqual(filtrar([ucp("4", [img("d")])], ARV(), { ...CONFIG, excluirCategoriasRaiz: ["Receitas"] }).permitidos.map((p) => p.id), ["4"]);
 });
 
-test("arvore: cats com o pai, etiqueta = raiz do menu, vitrine fora do menu vira destaque", async () => {
+test("arvore: cats com o pai, etiqueta = raiz do menu, so entram as categorias do menu da loja (vitrine fora do menu some)", async () => {
   const p = pasta();
   await rodada({ lerCat: async () => catalogo(base3()), classificar: classificadorFalso().fn, ...p });
   const { produtos, categorias } = lerDadosJs(p.siteArq);
@@ -67,11 +67,11 @@ test("arvore: cats com o pai, etiqueta = raiz do menu, vitrine fora do menu vira
   assert.equal(um.categoria, "A Granel");
   assert.deepEqual(categorias, [
     { id: "granel", nome: "A Granel", pai: null, grupo: "loja", total: 2 },
-    { id: "granel/mais-vendidos", nome: "Mais Vendidos", pai: "granel", grupo: "destaque", total: 1 },
+    { id: "granel/mais-vendidos", nome: "Mais Vendidos", pai: "granel", grupo: "loja", total: 1 },
     { id: "granel/oleaginosas", nome: "Oleaginosas", pai: "granel", grupo: "loja", total: 2 },
     { id: "temperos", nome: "Temperos", pai: null, grupo: "loja", total: 1 },
-    { id: "cliente-vip", nome: "Cliente Vip", pai: null, grupo: "destaque", total: 1 },
   ]);
+  assert.ok(!produtos.some((x) => (x.cats || []).includes("cliente-vip")), "produto nao carrega categoria fora do menu");
 });
 
 test("categoria nova aparece e categoria removida some, sem mexer no codigo", async () => {
