@@ -4,7 +4,7 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 337
+  "total": 334
  },
  {
   "id": "granel/mais-vendidos",
@@ -2904,7 +2904,6 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado com Abacaxi Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-abacaxi-premium-100g-10las/",
@@ -3086,7 +3085,6 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado Com Leite Ninho Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-leite-ninho-premium-100g-1sz1j/",
@@ -7824,7 +7822,6 @@ window.PRODUTOS = [
   "nome": "Pimenta Preta Em Grãos",
   "categoria": "Temperos",
   "cats": [
-   "granel",
    "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/pimenta-preta-em-graos/",
