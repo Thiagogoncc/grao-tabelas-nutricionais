@@ -218,33 +218,36 @@ h2{margin:0;font-size:22px;line-height:1.2;font-weight:500;outline:0;overflow-wr
   .ftab{--mh:calc(100vh - 230px)}
   h2{font-size:24px}
 }
-/* Celular e tablet: a ficha abre num cartão que sobe de baixo (metade da tela) por cima da lista, com o fundo escurecido.
+/* Celular e tablet: a ficha abre num cartão que sobe de baixo, por cima da lista, com o fundo escurecido. A altura é a do conteúdo
+   (a tabela aparece inteira), até 92% da tela; só passa disso se houver mais de uma tabela. O topo (alça e X) não rola.
    O link do QR (?p=) não usa o cartão: abre a ficha inteira. */
 .alca,.sfechar,.veu{display:none}
 @media (max-width:999px){
   html[data-s]{overflow:hidden}
-  html[data-s] .veu{display:block;position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.55);animation:ent 240ms linear}
-  html[data-s] .pag .dir{display:flex;flex-direction:column;position:fixed;left:0;right:0;bottom:0;z-index:30;width:min(100%,640px);height:50dvh;max-height:none;margin:0 auto;overflow:hidden;background:#fff;border-radius:12px 12px 0 0;box-shadow:0 -6px 28px rgba(0,0,0,.22);transition:transform 200ms ease-out;animation:folha 300ms cubic-bezier(.2,.8,.2,1)}
-  html[data-sx] .veu{animation:sai 230ms linear forwards}
-  html[data-sx] .pag .dir{animation:folhaFora 230ms cubic-bezier(.4,0,1,1) forwards}
+  html[data-s] .veu{display:block;position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.6);animation:ent 200ms linear}
+  html[data-s] .pag .dir{display:flex;flex-direction:column;position:fixed;left:0;right:0;bottom:0;z-index:30;width:min(100%,640px);height:auto;max-height:92dvh;margin:0 auto;overflow:hidden;background:#fff;border-radius:12px 12px 0 0;box-shadow:0 -6px 28px rgba(0,0,0,.22);transition:transform 200ms ease-out;animation:folha 260ms cubic-bezier(.2,.8,.2,1)}
+  html[data-s] .dir:focus{outline:0}
+  html[data-sx] .veu{animation:sai 200ms linear forwards}
+  html[data-sx] .pag .dir{animation:folhaFora 200ms cubic-bezier(.4,0,1,1) forwards}
   @keyframes folha{from{transform:translateY(100%)}to{transform:none}}
   @keyframes folhaFora{from{transform:translateY(var(--dy,0px))}to{transform:translateY(100%)}}
-  html[data-s] .alca{display:block;position:relative;flex:none;height:28px;touch-action:none;cursor:grab}
+  html[data-s] .alca{display:block;position:relative;flex:none;height:48px;background:#fff;touch-action:none;cursor:grab}
   html[data-s] .alca::before{content:"";position:absolute;left:50%;top:10px;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:rgba(50,50,53,.28)}
-  html[data-s] .sfechar{display:grid;place-items:center;position:absolute;top:0;right:4px;z-index:1;width:48px;height:48px;padding:0;border:0;border-radius:0;background:none;transition:background var(--f)}
+  html[data-s] .sfechar{display:grid;place-items:center;position:absolute;top:0;right:0;z-index:2;width:56px;height:48px;padding:0;border:0;border-radius:0;background:none;transition:background var(--f)}
   html[data-s] .sfechar:hover{background:var(--hover-claro)}
   html[data-s] .ph,html[data-s] .voltar{display:none}
-  html[data-s] .ficha{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 16px max(16px,env(safe-area-inset-bottom));animation:none}
+  html[data-s] .ficha{flex:0 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:0 16px max(72px,calc(env(safe-area-inset-bottom) + 24px));animation:none}
   html[data-s] .fgrid{display:block}
-  html[data-s] .fprod{display:flex;flex-direction:row;align-items:center;gap:14px;margin:0 48px 14px 0}
-  html[data-s] .fimg{width:72px;height:72px;aspect-ratio:auto}
+  html[data-s] .fprod{display:flex;flex-direction:row;align-items:center;gap:14px;margin:0 0 12px}
+  html[data-s] .fimg{width:64px;height:64px;aspect-ratio:auto}
   html[data-s] .fnome{gap:8px}
   html[data-s] h2{font-size:18px;line-height:1.25;font-weight:600}
   html[data-s] .ftab{margin:0 -16px;padding:0;border:0}
-  html[data-s] .ftab h3,html[data-s] .tcap{margin-left:16px}
+  html[data-s] .ftab h3{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  html[data-s] .tcap{margin-left:16px}
   html[data-s] .timg{border-width:1px 0}
-  html[data-s] .timg img{max-height:none}
-  html[data-s] .tb .btn{width:calc(100% - 32px);margin-left:16px}
+  html[data-s] .timg img{max-height:max(220px,calc(92dvh - 280px))}
+  html[data-s] .tb .btn{width:calc(100% - 32px);min-height:44px;margin:10px 16px 0}
   html[data-s] .breve{margin:0 16px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}

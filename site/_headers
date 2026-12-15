@@ -3,7 +3,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   X-Frame-Options: DENY
-  Content-Security-Policy: default-src 'none'; script-src 'sha256-IAzTq/7Fx7eKK6LIVoaaVYTIZiqpipH161JIzVeA4PM=' 'sha256-sJopdxPt35gtnFheXkE01vqmFrDPgdYcRNrY+Mzu+W8='; style-src 'sha256-IiN3eFJal+FpB0c42u8bs/v7oWAIaxSjcqLDPkrNeFA='; img-src 'self' https://acdn-us.mitiendanube.com data:; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'none'; script-src 'sha256-IAzTq/7Fx7eKK6LIVoaaVYTIZiqpipH161JIzVeA4PM=' 'sha256-co+n58Mogoe8sQCtFsWK/6n6ZR/dlll3Fr/X7jhu+dA='; style-src 'sha256-QZ5QQyQpvY3u9t+Df4qcyddigCgwIHqpTDU8hhdwCXE='; img-src 'self' https://acdn-us.mitiendanube.com data:; font-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
 
 /
   Cache-Control: public, max-age=0, must-revalidate

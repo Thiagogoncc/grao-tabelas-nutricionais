@@ -178,7 +178,7 @@ let saidaT = 0;
 function abrirFolha() {
   clearTimeout(saidaT); raiz.removeAttribute("data-sx"); dir.style.removeProperty("--dy"); dir.style.transform = "";
   if (!folhaAberta()) { raiz.setAttribute("data-s", ""); veu.hidden = false; }
-  travar(true); dir.setAttribute("role", "dialog"); dir.setAttribute("aria-modal", "true"); dir.setAttribute("aria-labelledby", "fnome");
+  travar(true); dir.tabIndex = -1; dir.setAttribute("role", "dialog"); dir.setAttribute("aria-modal", "true"); dir.setAttribute("aria-labelledby", "fnome");
 }
 function fecharFolha(depois) {
   clearTimeout(saidaT);
@@ -248,7 +248,7 @@ function abrir(id) {
   if (!S.p) { history.replaceState({ app: 1, y: scrollY }, "", u(S)); S.p = id; history.pushState({ app: 1, folha: mobile.matches ? 1 : 0 }, "", u(S)); }
   else { S.p = id; history.replaceState(history.state, "", u(S)); }
   pintarFicha(); marcar();
-  if (sheetEm()) $("sfechar").focus({ preventScroll: true });
+  if (sheetEm()) dir.focus({ preventScroll: true }); // o foco vai ao cartão (não ao X): sem anel de foco no botão ao tocar
   else if (mobile.matches) { scrollTo(0, 0); $("fnome").focus({ preventScroll: true }); }
 }
 let voltando = 0;
