@@ -32,7 +32,7 @@ window.CATEGORIAS = [
   "nome": "Frutas Secas e Desidratadas",
   "pai": "granel",
   "grupo": "loja",
-  "total": 38
+  "total": 39
  },
  {
   "id": "granel/farinhas-e-fibras",
@@ -7319,7 +7319,8 @@ window.PRODUTOS = [
   "categoria": "A Granel",
   "cats": [
    "granel",
-   "granel/queridinhos-da-grao"
+   "granel/queridinhos-da-grao",
+   "granel/frutas-secas-e-desidratadas"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-70-cacau-sem-adicao-de-acucar/",
   "foto": {
