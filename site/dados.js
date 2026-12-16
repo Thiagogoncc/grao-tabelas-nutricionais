@@ -4,21 +4,21 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 339
+  "total": 341
  },
  {
   "id": "granel/mais-vendidos",
   "nome": "Mais Vendidos",
   "pai": "granel",
   "grupo": "loja",
-  "total": 70
+  "total": 71
  },
  {
   "id": "granel/queridinhos-da-grao",
   "nome": "Queridinhos da Grão",
   "pai": "granel",
   "grupo": "loja",
-  "total": 83
+  "total": 85
  },
  {
   "id": "granel/oleaginosas",
@@ -102,7 +102,7 @@ window.CATEGORIAS = [
   "nome": "Snacks Premium",
   "pai": null,
   "grupo": "loja",
-  "total": 45
+  "total": 47
  }
 ];
 window.PRODUTOS = [
@@ -1116,6 +1116,58 @@ window.PRODUTOS = [
     "w": 1000,
     "h": 1000,
     "confianca": 0.94,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "id": "373200396",
+  "slug": "banana-liofilizada-drageada-com-chocolate-ao-leite-sem-adicao-de-acucar1",
+  "nome": "Banana Liofilizada Drageada com Chocolate ao Leite (Sem Adição de Açúcar)",
+  "categoria": "A Granel",
+  "cats": [
+   "granel",
+   "granel/mais-vendidos",
+   "granel/queridinhos-da-grao"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/banana-liofilizada-drageada-com-chocolate-ao-leite-sem-adicao-de-acucar1/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-2026-11-20t170531-901-cbf5c53c8eccf25fd017952051646068",
+   "w": 1254,
+   "h": 1254
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-liofilizada-drageada-575b42f30537fb9e0817926970553537",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.97,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "id": "364264119",
+  "slug": "banana-liofilizada-drageada-com-chocolate-ao-leite-sem-adicao-de-acucar-premium-100g",
+  "nome": "Banana Liofilizada Drageada com Chocolate ao Leite (Sem Adição de Açúcar) Premium 100g",
+  "categoria": "Snacks Premium",
+  "cats": [
+   "snacks-premium"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/banana-liofilizada-drageada-com-chocolate-ao-leite-sem-adicao-de-acucar-premium-100g/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-2026-11-20t171359-527-0199f87082cf44da3117952056918194",
+   "w": 1254,
+   "h": 1254
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-liofilizada-drageada-575b42f30537fb9e0817926970553537-1024-1024-1-b5a45675e2495ec7fc17952088228460",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.97,
     "metodo": "pixel+ocr"
    }
   ],
@@ -7230,6 +7282,57 @@ window.PRODUTOS = [
     "w": 1000,
     "h": 1000,
     "confianca": 0.89,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "id": "365294201",
+  "slug": "morango-liofilizado-drageado-com-chocolate-70-sem-adicao-de-acucar-premium-100g",
+  "nome": "Morango Liofilizado Drageado com Chocolate 70% (Sem Adição de Açúcar) Premium 100g",
+  "categoria": "Snacks Premium",
+  "cats": [
+   "snacks-premium"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-70-sem-adicao-de-acucar-premium-100g/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-2026-11-05t173132-980-6f1019ccebea7a7db917944069671563",
+   "w": 955,
+   "h": 955
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/morango-liofilizado-drageado-com-chocolate-70-1-c739f78b4ffa0451f517927014059519-1024-1024-1-a96245a742ebf058ff17952089879851",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.97,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "id": "344160917",
+  "slug": "morango-liofilizado-drageado-com-chocolate-70-cacau-sem-adicao-de-acucar",
+  "nome": "Morango Liofilizado Drageado Com Chocolate 70% Cacau Sem Adição de Açúcar",
+  "categoria": "A Granel",
+  "cats": [
+   "granel",
+   "granel/queridinhos-da-grao"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/morango-liofilizado-drageado-com-chocolate-70-cacau-sem-adicao-de-acucar/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/69704326090b318a1c22e629133ed5d4-9fb021e8f7f967918717787915299998-1024-1024-fd5353f9893a4d8a8717910462793879",
+   "w": 1024,
+   "h": 1024
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/morango-liofilizado-drageado-com-chocolate-70-1-c739f78b4ffa0451f517927014059519",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.97,
     "metodo": "pixel+ocr"
    }
   ],

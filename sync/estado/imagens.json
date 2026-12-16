@@ -857,6 +857,28 @@
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
  },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/4df60b3d2524357498a84c6962751050-3084d531cb2695aa8117915569457208": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.003,
+   "escuro": 0.355,
+   "saturacao": 0.665,
+   "borda": 0.008,
+   "linhas": 0,
+   "cores4": 0.467,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 640,
+  "h": 640,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
+ },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/50192f98bcc69ee320740aedeffc092e-52e34dfa2055a514b317912322329309": {
   "tipo": "produto",
   "confianca": 0.95,
@@ -1274,6 +1296,28 @@
   "h": 1254,
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/69704326090b318a1c22e629133ed5d4-9fb021e8f7f967918717787915299998-1024-1024-fd5353f9893a4d8a8717910462793879": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.003,
+   "escuro": 0.572,
+   "saturacao": 0.731,
+   "borda": 0.009,
+   "linhas": 0,
+   "cores4": 0.577,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 1024,
+  "h": 1024,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
  },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/6a207a1a273ff54bcde665e55e0e837e-91e9686f5535a7894d17948478341805": {
   "tipo": "produto",
@@ -2969,6 +3013,28 @@
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
  },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-1111-150c91bdcd0d95240d17944074157249": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.003,
+   "escuro": 0.357,
+   "saturacao": 0.664,
+   "borda": 0.009,
+   "linhas": 0,
+   "cores4": 0.468,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 885,
+  "h": 885,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
+ },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-4-880830ba78f499d44917910462087653": {
   "tipo": "produto",
   "confianca": 0.95,
@@ -3188,6 +3254,50 @@
   "h": 1000,
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-liofilizada-drageada-575b42f30537fb9e0817926970553537": {
+  "tipo": "tabela",
+  "confianca": 0.97,
+  "metodo": "pixel+ocr",
+  "medidas": {
+   "branco": 0.016,
+   "escuro": 0.181,
+   "saturacao": 0.761,
+   "borda": 0.032,
+   "linhas": 0,
+   "cores4": 0.458,
+   "leituras": 1,
+   "termos": 10,
+   "titulo": true,
+   "energia": true
+  },
+  "webp": true,
+  "w": 1000,
+  "h": 1000,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-liofilizada-drageada-575b42f30537fb9e0817926970553537-1024-1024-1-b5a45675e2495ec7fc17952088228460": {
+  "tipo": "tabela",
+  "confianca": 0.97,
+  "metodo": "pixel+ocr",
+  "medidas": {
+   "branco": 0.015,
+   "escuro": 0.181,
+   "saturacao": 0.761,
+   "borda": 0.031,
+   "linhas": 0,
+   "cores4": 0.457,
+   "leituras": 1,
+   "termos": 10,
+   "titulo": true,
+   "energia": true
+  },
+  "webp": true,
+  "w": 1000,
+  "h": 1000,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
  },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-passa-fa5f2b2780f115c50817936320938672": {
   "tipo": "tabela",
@@ -9921,6 +10031,28 @@
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
  },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-2026-11-05t173132-980-6f1019ccebea7a7db917944069671563": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.04,
+   "escuro": 0.528,
+   "saturacao": 0.558,
+   "borda": 0.034,
+   "linhas": 0,
+   "cores4": 0.609,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 955,
+  "h": 955,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
+ },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-2026-11-05t173602-224-f8aaa033ff8245924217944070258423": {
   "tipo": "produto",
   "confianca": 0.95,
@@ -10008,6 +10140,50 @@
   "h": 810,
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-2026-11-20t170531-901-cbf5c53c8eccf25fd017952051646068": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0,
+   "escuro": 0.103,
+   "saturacao": 0.741,
+   "borda": 0.001,
+   "linhas": 0,
+   "cores4": 0.598,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 1254,
+  "h": 1254,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-2026-11-20t171359-527-0199f87082cf44da3117952056918194": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.016,
+   "escuro": 0.507,
+   "saturacao": 0.635,
+   "borda": 0.049,
+   "linhas": 0,
+   "cores4": 0.615,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 1254,
+  "h": 1254,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
  },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-21-06f3a8442c32dfe6ae17910666572803": {
   "tipo": "produto",
@@ -13859,6 +14035,28 @@
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
  },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-74dd177ba7613cd11e17944069667682": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.007,
+   "escuro": 0.321,
+   "saturacao": 0.58,
+   "borda": 0.006,
+   "linhas": 0,
+   "cores4": 0.327,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 858,
+  "h": 858,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
+ },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-75-445e5c4608f5c1078e17913376459271": {
   "tipo": "produto",
   "confianca": 0.95,
@@ -14144,6 +14342,28 @@
   "h": 1254,
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-79-614a2fac521bc15df917910462831189": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.015,
+   "escuro": 0.4,
+   "saturacao": 0.578,
+   "borda": 0.015,
+   "linhas": 0,
+   "cores4": 0.37,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 1254,
+  "h": 1254,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
  },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/chatgpt-79-6443fde7d35474950c17910863940385": {
   "tipo": "produto",
@@ -24792,6 +25012,50 @@
   "h": 1000,
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/morango-liofilizado-drageado-com-chocolate-70-1-c739f78b4ffa0451f517927014059519": {
+  "tipo": "tabela",
+  "confianca": 0.97,
+  "metodo": "pixel+ocr",
+  "medidas": {
+   "branco": 0.002,
+   "escuro": 0.833,
+   "saturacao": 0.135,
+   "borda": 0.036,
+   "linhas": 0,
+   "cores4": 0.805,
+   "leituras": 1,
+   "termos": 10,
+   "titulo": true,
+   "energia": true
+  },
+  "webp": true,
+  "w": 1000,
+  "h": 1000,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
+ },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/morango-liofilizado-drageado-com-chocolate-70-1-c739f78b4ffa0451f517927014059519-1024-1024-1-a96245a742ebf058ff17952089879851": {
+  "tipo": "tabela",
+  "confianca": 0.97,
+  "metodo": "pixel+ocr",
+  "medidas": {
+   "branco": 0.002,
+   "escuro": 0.833,
+   "saturacao": 0.135,
+   "borda": 0.036,
+   "linhas": 0,
+   "cores4": 0.804,
+   "leituras": 1,
+   "termos": 10,
+   "titulo": true,
+   "energia": true
+  },
+  "webp": true,
+  "w": 1000,
+  "h": 1000,
+  "v": 2,
+  "em": "2026-12-16T18:50:59.333Z"
  },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/morango-liofilizado-drageado-com-chocolate-branco-1-fe6b797a869291137a17927013878216": {
   "tipo": "tabela",
