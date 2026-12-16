@@ -4,7 +4,7 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 339
+  "total": 338
  },
  {
   "id": "granel/mais-vendidos",
@@ -2904,7 +2904,6 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado com Abacaxi Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
-   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-abacaxi-premium-100g-10las/",
