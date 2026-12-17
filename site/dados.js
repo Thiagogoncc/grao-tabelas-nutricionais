@@ -39,7 +39,7 @@ window.CATEGORIAS = [
   "nome": "Farinhas e Fibras",
   "pai": "granel",
   "grupo": "loja",
-  "total": 34
+  "total": 33
  },
  {
   "id": "granel/graos-e-sementes",
@@ -4493,8 +4493,7 @@ window.PRODUTOS = [
   "nome": "Extrato De Açaí",
   "categoria": "A Granel",
   "cats": [
-   "granel",
-   "granel/farinhas-e-fibras"
+   "granel"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/acai-desidratado-em-po/",
   "foto": {
