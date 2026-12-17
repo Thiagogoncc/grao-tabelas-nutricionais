@@ -4,7 +4,7 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 341
+  "total": 340
  },
  {
   "id": "granel/mais-vendidos",
@@ -53,7 +53,7 @@ window.CATEGORIAS = [
   "nome": "Café da Manhã",
   "pai": "granel",
   "grupo": "loja",
-  "total": 42
+  "total": 41
  },
  {
   "id": "temperos",
@@ -1090,32 +1090,6 @@ window.PRODUTOS = [
     "w": 1000,
     "h": 1000,
     "confianca": 0.97,
-    "metodo": "pixel+ocr"
-   }
-  ],
-  "status": "ok"
- },
- {
-  "id": "319476077",
-  "slug": "banana-cristalizada",
-  "nome": "Banana Cristalizada",
-  "categoria": "A Granel",
-  "cats": [
-   "granel",
-   "granel/cafe-da-manha"
-  ],
-  "urlLoja": "https://graonutriworld.com.br/produtos/banana-cristalizada/",
-  "foto": {
-   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-cristalizada-100g-f957d9351e280eee6b17691940960085",
-   "w": 1000,
-   "h": 1000
-  },
-  "tabelas": [
-   {
-    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/banana-cristalizada-777ffd12093cf8a77517936320778943",
-    "w": 1000,
-    "h": 1000,
-    "confianca": 0.94,
     "metodo": "pixel+ocr"
    }
   ],
