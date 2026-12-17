@@ -229,3 +229,15 @@ test("lerUcp: resposta 200 com texto de erro (nao JSON) e repetida, nao derruba 
   assert.equal(r.produtos.length, 1);
   assert.equal(mcp, 2);
 });
+
+test("erroDeRede: queda da loja nao derruba a rodada, erro de codigo derruba", async () => {
+  const { erroDeRede } = await import("./sync.mjs");
+  assert.equal(erroDeRede(new Error("fetch failed")), true);
+  assert.equal(erroDeRede(Object.assign(new Error("x"), { cause: { code: "ECONNRESET" } })), true);
+  assert.equal(erroDeRede(new Error("HTTP 503 em https://x")), true);
+  assert.equal(erroDeRede(new Error("HTTP 429 em https://x")), true);
+  assert.equal(erroDeRede(Object.assign(new Error("The operation was aborted"), { name: "TimeoutError" })), true);
+  assert.equal(erroDeRede(new Error("HTTP 404 em https://x")), false);
+  assert.equal(erroDeRede(new Error("Unexpected token 'E', \"Error whil\"... is not valid JSON")), false);
+  assert.equal(erroDeRede(new TypeError("Cannot read properties of undefined")), false);
+});

@@ -1,5 +1,5 @@
 # Rodada automatica das tabelas nutricionais: le a loja, acha as tabelas nas fotos e atualiza site/dados.js.
-# So faz commit quando algo mudou de verdade. Se a rodada falha, o workflow fica vermelho e o GitHub avisa por e-mail.
+# So faz commit quando algo mudou de verdade. Queda da loja (rede, tempo esgotado, 5xx) = aviso amarelo e a proxima rodada tenta de novo; erro de codigo deixa o workflow vermelho e o GitHub avisa por e-mail.
 name: Tabelas nutricionais
 
 on:

@@ -266,6 +266,17 @@ export function isoBrasilia(d) {
   return `${t}-03:00`;
 }
 
+// A loja fora do ar ou lenta por alguns minutos (rede, tempo esgotado, HTTP 5xx ou 429) nao e defeito do sincronizador:
+// a rodada nao escreve nada, o site segue com o catalogo anterior e a rodada seguinte (10 minutos depois) tenta de novo.
+// Falhar aqui so fazia o GitHub mandar e-mail de "Run failed" a cada queda da loja. Erro de codigo continua falhando.
+export function erroDeRede(e) {
+  const msg = String(e?.message ?? e);
+  const cod = String(e?.cause?.code ?? e?.code ?? "");
+  return /^fetch failed$|timed? ?out|aborted|socket|network/i.test(msg)
+    || /^(ECONNRESET|ECONNREFUSED|ETIMEDOUT|ENOTFOUND|EAI_AGAIN|UND_ERR_[A-Z_]+)$/.test(cod)
+    || /^HTTP (5\d\d|429)\b/.test(msg) || e?.name === "TimeoutError" || e?.name === "AbortError";
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   try {
     const i = process.argv.indexOf("--amostra");
@@ -276,7 +287,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log(JSON.stringify(r, null, 1));
     console.log(`RESUMO=${r.resumo || "Atualiza: estado da rodada"}`);
   } catch (e) {
-    console.error(e.message);
-    process.exitCode = 1;
+    if (erroDeRede(e)) {
+      console.log(`::warning::A loja nao respondeu nesta rodada (${e.message}). Nada foi alterado; a proxima rodada tenta de novo.`);
+      console.log("RESUMO=");
+    } else {
+      console.error(e.message);
+      process.exitCode = 1;
+    }
   }
 }
