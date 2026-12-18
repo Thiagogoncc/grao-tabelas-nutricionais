@@ -22681,6 +22681,28 @@
   "v": 2,
   "em": "2026-12-14T17:07:46.011Z"
  },
+ "https://acdn-us.mitiendanube.com/stores/007/024/238/products/imagem_produto_6552_20230228172832_-1264947489-acac1012763f52c27f17976159056568": {
+  "tipo": "produto",
+  "confianca": 0.95,
+  "metodo": "ocr-sem-tabela",
+  "medidas": {
+   "branco": 0.64,
+   "escuro": 0.002,
+   "saturacao": 0.197,
+   "borda": 0.015,
+   "linhas": 0,
+   "cores4": 0.704,
+   "leituras": 1,
+   "termos": 0,
+   "titulo": false,
+   "energia": false
+  },
+  "webp": true,
+  "w": 800,
+  "h": 800,
+  "v": 2,
+  "em": "2026-12-18T17:51:06.679Z"
+ },
  "https://acdn-us.mitiendanube.com/stores/007/024/238/products/imagem_produto_6554_20230301105550_93008126-9700591956ca527f8317951163063068": {
   "tipo": "produto",
   "confianca": 0.95,
