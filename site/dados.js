@@ -53,7 +53,7 @@ window.CATEGORIAS = [
   "nome": "Café da Manhã",
   "pai": "granel",
   "grupo": "loja",
-  "total": 41
+  "total": 39
  },
  {
   "id": "temperos",
@@ -5114,8 +5114,7 @@ window.PRODUTOS = [
   "nome": "Fruit Rings",
   "categoria": "A Granel",
   "cats": [
-   "granel",
-   "granel/cafe-da-manha"
+   "granel"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/fruit-rings/",
   "foto": {
@@ -5969,8 +5968,7 @@ window.PRODUTOS = [
   "nome": "Leite De Coco Em Pó",
   "categoria": "A Granel",
   "cats": [
-   "granel",
-   "granel/cafe-da-manha"
+   "granel"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/leite-de-coco-em-po/",
   "foto": {
