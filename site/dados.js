@@ -4,7 +4,7 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 337
+  "total": 340
  },
  {
   "id": "granel/mais-vendidos",
@@ -3329,6 +3329,7 @@ window.PRODUTOS = [
   "nome": "Colorau Tradicional",
   "categoria": "Temperos",
   "cats": [
+   "granel",
    "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/colorau-tradicional/",
@@ -8338,6 +8339,31 @@ window.PRODUTOS = [
   "status": "ok"
  },
  {
+  "id": "319476052",
+  "slug": "proteina-de-soja-grauda-sabor-bacon",
+  "nome": "Proteína De Soja Graúda Sabor Bacon",
+  "categoria": "A Granel",
+  "cats": [
+   "granel"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/proteina-de-soja-grauda-sabor-bacon/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/proteina-de-soja-grauda-sabor-bacon-100g-f2aaccb3e4b3fba89917694317736042-1024-1024-7b78ee9667e9c072e617923443400267",
+   "w": 1000,
+   "h": 1000
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/proteana-de-soja-graada-sabor-bacon-08110ee1514358c3c317936369197254",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.94,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
   "id": "319466911",
   "slug": "proteina-de-soja-grauda-sabor-galinha",
   "nome": "Proteína De Soja Graúda Sabor Galinha",
@@ -9113,6 +9139,7 @@ window.PRODUTOS = [
   "nome": "Tempero Baiano Tradicional",
   "categoria": "Temperos",
   "cats": [
+   "granel",
    "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tempero-baiano-tradicional/",
