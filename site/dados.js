@@ -4,7 +4,7 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 340
+  "total": 338
  },
  {
   "id": "granel/mais-vendidos",
@@ -3329,7 +3329,6 @@ window.PRODUTOS = [
   "nome": "Colorau Tradicional",
   "categoria": "Temperos",
   "cats": [
-   "granel",
    "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/colorau-tradicional/",
@@ -9139,7 +9138,6 @@ window.PRODUTOS = [
   "nome": "Tempero Baiano Tradicional",
   "categoria": "Temperos",
   "cats": [
-   "granel",
    "temperos"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/tempero-baiano-tradicional/",
