@@ -4,21 +4,21 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 340
+  "total": 336
  },
  {
   "id": "granel/mais-vendidos",
   "nome": "Mais Vendidos",
   "pai": "granel",
   "grupo": "loja",
-  "total": 71
+  "total": 69
  },
  {
   "id": "granel/queridinhos-da-grao",
   "nome": "Queridinhos da Grão",
   "pai": "granel",
   "grupo": "loja",
-  "total": 85
+  "total": 81
  },
  {
   "id": "granel/oleaginosas",
@@ -102,7 +102,7 @@ window.CATEGORIAS = [
   "nome": "Snacks Premium",
   "pai": null,
   "grupo": "loja",
-  "total": 47
+  "total": 45
  }
 ];
 window.PRODUTOS = [
@@ -3966,114 +3966,6 @@ window.PRODUTOS = [
   "tabelas": [
    {
     "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/drageado-de-avela-gianduia-zero-adiaao-de-aaacar-1-7a6835ce5491ff55c217927012478612",
-    "w": 1000,
-    "h": 1000,
-    "confianca": 0.97,
-    "metodo": "pixel+ocr"
-   }
-  ],
-  "status": "ok"
- },
- {
-  "id": "386778053",
-  "slug": "drageado-de-banoffe-sem-adicao-de-acucar-oo7fj",
-  "nome": "Drageado de Banoffe (Sem Adição de Açúcar)",
-  "categoria": "A Granel",
-  "cats": [
-   "granel",
-   "granel/mais-vendidos",
-   "granel/queridinhos-da-grao"
-  ],
-  "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-banoffe-sem-adicao-de-acucar-oo7fj/",
-  "foto": {
-   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/0c7b68ae34305aaa531291a510152d3e-ff30712d1b6671cd4417968377590409",
-   "w": 826,
-   "h": 826
-  },
-  "tabelas": [
-   {
-    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/drageado-de-banoffe-banana-passa-com-canela-15d58a80f0eeba246017968431839607",
-    "w": 1000,
-    "h": 1000,
-    "confianca": 0.97,
-    "metodo": "pixel+ocr"
-   }
-  ],
-  "status": "ok"
- },
- {
-  "id": "386827581",
-  "slug": "drageado-de-banoffee-sem-adicao-de-acucar-100g-1a1nr",
-  "nome": "Drageado de Banoffee (Sem Adição de Açúcar) 100g",
-  "categoria": "Snacks Premium",
-  "cats": [
-   "granel",
-   "granel/queridinhos-da-grao",
-   "snacks-premium"
-  ],
-  "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-banoffee-sem-adicao-de-acucar-100g-1a1nr/",
-  "foto": {
-   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/21f7483048c3e7b9ee7e8417875b7498-b37b32b8a9ba64aa4e17968470768391",
-   "w": 898,
-   "h": 898
-  },
-  "tabelas": [
-   {
-    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/fab17263480baf638f042201f477230a-836a2e9c4e8838e9c617968470866853",
-    "w": 1000,
-    "h": 1000,
-    "confianca": 0.97,
-    "metodo": "pixel+ocr"
-   }
-  ],
-  "status": "ok"
- },
- {
-  "id": "386778095",
-  "slug": "drageado-de-cappuccino-sem-adicao-de-acucar-ljzkh",
-  "nome": "Drageado de Cappuccino (Sem Adição de Açúcar)",
-  "categoria": "A Granel",
-  "cats": [
-   "granel",
-   "granel/mais-vendidos",
-   "granel/queridinhos-da-grao"
-  ],
-  "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-cappuccino-sem-adicao-de-acucar-ljzkh/",
-  "foto": {
-   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/5b89946c5ea489274d355c2d2642e9a7-20f67d2a5efd0bbac417968377801131",
-   "w": 760,
-   "h": 760
-  },
-  "tabelas": [
-   {
-    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/drageado-de-avela-com-choocolate-branco-zero-adiaao-de-aaacar-9d0af86ed9364428c817968431661858",
-    "w": 1000,
-    "h": 1000,
-    "confianca": 0.97,
-    "metodo": "pixel+ocr"
-   }
-  ],
-  "status": "ok"
- },
- {
-  "id": "386827600",
-  "slug": "drageado-de-cappuccino-sem-adicao-de-acucar-100g-1m5qi",
-  "nome": "Drageado de Cappuccino (Sem Adição de Açúcar) 100g",
-  "categoria": "Snacks Premium",
-  "cats": [
-   "granel",
-   "granel/queridinhos-da-grao",
-   "snacks-premium"
-  ],
-  "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-cappuccino-sem-adicao-de-acucar-100g-1m5qi/",
-  "foto": {
-   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/c5af5a4d1e1bfac3b89e6c0b5681640e-b5905e11f6ad862a3a17968470802672",
-   "w": 898,
-   "h": 898
-  },
-  "tabelas": [
-   {
-    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/drageado-de-avela-com-choocolate-branco-zero-adiaao-de-aaacar-18cb2a084c2c896ce517972498490729",
     "w": 1000,
     "h": 1000,
     "confianca": 0.97,
