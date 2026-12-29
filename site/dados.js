@@ -4,21 +4,21 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 332
+  "total": 335
  },
  {
   "id": "granel/mais-vendidos",
   "nome": "Mais Vendidos",
   "pai": "granel",
   "grupo": "loja",
-  "total": 67
+  "total": 68
  },
  {
   "id": "granel/queridinhos-da-grao",
   "nome": "Queridinhos da Grão",
   "pai": "granel",
   "grupo": "loja",
-  "total": 77
+  "total": 80
  },
  {
   "id": "granel/oleaginosas",
@@ -102,7 +102,7 @@ window.CATEGORIAS = [
   "nome": "Snacks Premium",
   "pai": null,
   "grupo": "loja",
-  "total": 42
+  "total": 44
  }
 ];
 window.PRODUTOS = [
@@ -3896,6 +3896,33 @@ window.PRODUTOS = [
   "status": "ok"
  },
  {
+  "id": "386827555",
+  "slug": "drageado-de-avela-com-chocolate-branco-sem-adicao-de-acucar-100g-fsxq9",
+  "nome": "Drageado de Avelã com Chocolate Branco (Sem Adição de Açúcar) 100g",
+  "categoria": "Snacks Premium",
+  "cats": [
+   "granel",
+   "granel/queridinhos-da-grao",
+   "snacks-premium"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/drageado-de-avela-com-chocolate-branco-sem-adicao-de-acucar-100g-fsxq9/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/fa58be67f6fb6c54bfc5bb5cc264bb03-802f2489df5005e98917968470733511",
+   "w": 898,
+   "h": 898
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/609b79be4acd701309cd2f95e25f9cc1-07a87cc1555a8c3d0e17968470835013",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.97,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
   "id": "363477005",
   "slug": "drageado-de-avela-gianduia-premium-sem-adicao-de-acucar-100g",
   "nome": "Drageado de Avelã Gianduia Premium (Sem Adição de Açúcar) 100g",
@@ -6776,6 +6803,60 @@ window.PRODUTOS = [
     "w": 1000,
     "h": 1000,
     "confianca": 0.97,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "id": "386778134",
+  "slug": "mix-drageado-gianduia-e-drageado-de-avela-com-chocolate-branco-kmrli",
+  "nome": "Mix Drageado Gianduia e Drageado de Avelã com Chocolate Branco",
+  "categoria": "A Granel",
+  "cats": [
+   "granel",
+   "granel/mais-vendidos",
+   "granel/queridinhos-da-grao"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/mix-drageado-gianduia-e-drageado-de-avela-com-chocolate-branco-kmrli/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/63c41f55a821014f78bb8805a08b113b-ea31cf511069b8214b17968378011371",
+   "w": 826,
+   "h": 826
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/mix-drageado-de-avela-com-choocolate-branco-e-chocolate-ao-leite-zero-adiaao-de-aaacar-bc4417f9a3fd6a611317968430892347",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.91,
+    "metodo": "pixel+ocr"
+   }
+  ],
+  "status": "ok"
+ },
+ {
+  "id": "386827626",
+  "slug": "mix-drageado-gianduia-e-drageado-de-avela-com-chocolate-branco-100g-5fyoj",
+  "nome": "Mix Drageado Gianduia e Drageado de Avelã com Chocolate Branco 100g",
+  "categoria": "Snacks Premium",
+  "cats": [
+   "granel",
+   "granel/queridinhos-da-grao",
+   "snacks-premium"
+  ],
+  "urlLoja": "https://graonutriworld.com.br/produtos/mix-drageado-gianduia-e-drageado-de-avela-com-chocolate-branco-100g-5fyoj/",
+  "foto": {
+   "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/f8acfdeaaaf7ef0317157e5736235d48-60628de3a39934183917968470841713",
+   "w": 976,
+   "h": 976
+  },
+  "tabelas": [
+   {
+    "base": "https://acdn-us.mitiendanube.com/stores/007/024/238/products/4c671cc9e2001e41155d111d76a5bf3d-385f12f03cb0e77ffd17968470950082",
+    "w": 1000,
+    "h": 1000,
+    "confianca": 0.91,
     "metodo": "pixel+ocr"
    }
   ],
