@@ -53,7 +53,7 @@ window.CATEGORIAS = [
   "nome": "Café da Manhã",
   "pai": "granel",
   "grupo": "loja",
-  "total": 41
+  "total": 39
  },
  {
   "id": "temperos",
@@ -1309,8 +1309,7 @@ window.PRODUTOS = [
   "nome": "Biscoito Amanteigado Uga Uga Recheado Goiabada",
   "categoria": "A Granel",
   "cats": [
-   "granel",
-   "granel/cafe-da-manha"
+   "granel"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-amanteigado-uga-uga-recheado-goiabada/",
   "foto": {
@@ -1387,8 +1386,7 @@ window.PRODUTOS = [
   "nome": "Biscoito Cookies De Linhaça E Castanha Caju",
   "categoria": "A Granel",
   "cats": [
-   "granel",
-   "granel/cafe-da-manha"
+   "granel"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/biscoito-cookies-de-linhaca-e-castanha-caju/",
   "foto": {
