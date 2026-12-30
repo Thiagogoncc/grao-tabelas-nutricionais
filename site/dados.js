@@ -4,7 +4,7 @@ window.CATEGORIAS = [
   "nome": "A Granel",
   "pai": null,
   "grupo": "loja",
-  "total": 332
+  "total": 335
  },
  {
   "id": "granel/mais-vendidos",
@@ -3112,6 +3112,7 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado Com Leite Ninho Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
+   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-leite-ninho-premium-100g-1sz1j/",
@@ -3137,6 +3138,7 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado com Morango Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
+   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-com-morango-premium-100g-acfx7/",
@@ -3222,6 +3224,7 @@ window.PRODUTOS = [
   "nome": "Coco Caramelizado em Lascas Premium 100g",
   "categoria": "Snacks Premium",
   "cats": [
+   "granel",
    "snacks-premium"
   ],
   "urlLoja": "https://graonutriworld.com.br/produtos/coco-caramelizado-em-lascas-premium-100g-z8ab3/",
